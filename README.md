@@ -69,8 +69,9 @@ not recorded. In outline:
 4. **Compare.** Check the cohorts and values against `data/reported/`. This
    step needs no GPU or internet access.
 
-The Zenodo data deposit (DOI to be added at release) holds one OpenFold3 structure
-per protein for the benchmark, held-out, allostery and SKEMPI panels, the sector
+The Zenodo data deposit
+([doi:10.5281/zenodo.24730161](https://doi.org/10.5281/zenodo.24730161)) holds one
+OpenFold3 structure per protein for the benchmark, held-out, allostery and SKEMPI panels, the sector
 assignments with and without contact weighting (`sectors.tsv`) and the paper's
 reference summary tables. It holds no result bundles or other intermediate
 outputs.

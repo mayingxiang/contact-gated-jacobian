@@ -167,7 +167,8 @@ The benchmark stage writes its summary tables to
   coverage and case-study scores. `data/reported/heldout_homology.json` holds the
   held-out homology check. Compare its `best_hits` and `sensitivity` with
   `$ROOT/analysis/heldout_homology.json`.
-- **Reference tables (Zenodo).** The deposit's `method_summary.csv`,
+- **Reference tables (Zenodo).** The
+  [Zenodo deposit](https://doi.org/10.5281/zenodo.24730161)'s `method_summary.csv`,
   `method_summary_label_keyed_streams.csv`, `paired_summary.csv` and
   `class_paired_summary.csv` correspond to the files of the same names in your
   summary directory (your files have extra columns). Match rows by `label`,
