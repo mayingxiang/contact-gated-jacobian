@@ -1,0 +1,279 @@
+{
+  "method": {
+    "alignment": "local Smith-Waterman, BLOSUM62, gap open -11, extend -1",
+    "identity": "identities / (aligned residues + gaps)",
+    "coverage": "aligned residues / held-out sequence length",
+    "close_relative": "identity >= 0.35 and coverage >= 0.8",
+    "bootstrap": "percentile, 10000 resamples of proteins, numpy default_rng(0)",
+    "test": "two-sided Wilcoxon signed-rank",
+    "scope": "post hoc sensitivity analysis"
+  },
+  "close_relatives": [
+    "ood_abl1",
+    "ood_cdk1",
+    "ood_cdk2",
+    "ood_hsp90",
+    "ood_neur",
+    "ood_romk"
+  ],
+  "best_hits": [
+    {
+      "slug": "ood_neur",
+      "length": 454,
+      "accession": "P03470",
+      "identity": 0.9405286343612335,
+      "coverage": 0.9977973568281938,
+      "aligned": 453,
+      "close_relative": true
+    },
+    {
+      "slug": "ood_hsp90",
+      "length": 732,
+      "accession": "P02829",
+      "identity": 0.6263888888888889,
+      "coverage": 0.9576502732240437,
+      "aligned": 701,
+      "close_relative": true
+    },
+    {
+      "slug": "ood_abl1",
+      "length": 252,
+      "accession": "P12931",
+      "identity": 0.5079365079365079,
+      "coverage": 0.9880952380952381,
+      "aligned": 249,
+      "close_relative": true
+    },
+    {
+      "slug": "ood_romk",
+      "length": 391,
+      "accession": "P35561",
+      "identity": 0.46518105849582175,
+      "coverage": 0.887468030690537,
+      "aligned": 347,
+      "close_relative": true
+    },
+    {
+      "slug": "ood_cdk2",
+      "length": 298,
+      "accession": "P28482",
+      "identity": 0.37,
+      "coverage": 0.9530201342281879,
+      "aligned": 284,
+      "close_relative": true
+    },
+    {
+      "slug": "ood_cdk1",
+      "length": 297,
+      "accession": "P28482",
+      "identity": 0.36860068259385664,
+      "coverage": 0.936026936026936,
+      "aligned": 278,
+      "close_relative": true
+    },
+    {
+      "slug": "ood_tryp",
+      "length": 246,
+      "accession": "P0DTD1",
+      "identity": 0.3025210084033613,
+      "coverage": 0.37398373983739835,
+      "aligned": 92,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_jun",
+      "length": 331,
+      "accession": "P04626",
+      "identity": 0.291970802919708,
+      "coverage": 0.3323262839879154,
+      "aligned": 110,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_pka",
+      "length": 351,
+      "accession": "P04049",
+      "identity": 0.2857142857142857,
+      "coverage": 0.5156695156695157,
+      "aligned": 181,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_aqp1",
+      "length": 269,
+      "accession": "Q99IB8",
+      "identity": 0.275,
+      "coverage": 0.3903345724907063,
+      "aligned": 105,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_groel",
+      "length": 548,
+      "accession": "P04035",
+      "identity": 0.26,
+      "coverage": 0.17335766423357665,
+      "aligned": 95,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_pgk1",
+      "length": 417,
+      "accession": "P04626",
+      "identity": 0.25842696629213485,
+      "coverage": 0.3381294964028777,
+      "aligned": 141,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_esr1",
+      "length": 595,
+      "accession": "P37231",
+      "identity": 0.25820568927789933,
+      "coverage": 0.653781512605042,
+      "aligned": 389,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_ca2",
+      "length": 260,
+      "accession": "P08581",
+      "identity": 0.25225225225225223,
+      "coverage": 0.34615384615384615,
+      "aligned": 90,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_akt1",
+      "length": 480,
+      "accession": "P12931",
+      "identity": 0.2480916030534351,
+      "coverage": 0.5083333333333333,
+      "aligned": 244,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_hsc70",
+      "length": 646,
+      "accession": "O94993",
+      "identity": 0.24,
+      "coverage": 0.29876160990712075,
+      "aligned": 193,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_lyz",
+      "length": 147,
+      "accession": "P0DTC2",
+      "identity": 0.23809523809523808,
+      "coverage": 0.673469387755102,
+      "aligned": 99,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_tbp",
+      "length": 339,
+      "accession": "Q99IB8",
+      "identity": 0.2366412213740458,
+      "coverage": 0.3687315634218289,
+      "aligned": 125,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_glut1",
+      "length": 492,
+      "accession": "P08100",
+      "identity": 0.22564102564102564,
+      "coverage": 0.3130081300813008,
+      "aligned": 154,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_gapdh",
+      "length": 335,
+      "accession": "P04035",
+      "identity": 0.22448979591836735,
+      "coverage": 0.34328358208955223,
+      "aligned": 115,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_ar",
+      "length": 920,
+      "accession": "P37231",
+      "identity": 0.22318840579710145,
+      "coverage": 0.33369565217391306,
+      "aligned": 307,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_polio3c",
+      "length": 213,
+      "accession": "P01112",
+      "identity": 0.21739130434782608,
+      "coverage": 0.4272300469483568,
+      "aligned": 91,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_hivrt",
+      "length": 560,
+      "accession": "P02829",
+      "identity": 0.215962441314554,
+      "coverage": 0.3410714285714286,
+      "aligned": 191,
+      "close_relative": false
+    },
+    {
+      "slug": "ood_hsp60",
+      "length": 573,
+      "accession": "P02829",
+      "identity": 0.19138755980861244,
+      "coverage": 0.31413612565445026,
+      "aligned": 180,
+      "close_relative": false
+    }
+  ],
+  "sensitivity": {
+    "all": {
+      "vs_ungated": {
+        "n": 24,
+        "mean_ref": 4.18225,
+        "mean_gated": 4.999041666666667,
+        "mean_diff": 0.8167916666666666,
+        "ci95_lo": 0.29376562499999986,
+        "ci95_hi": 1.4177604166666664,
+        "wilcoxon_p": 0.0025163888931274414
+      },
+      "vs_contacts": {
+        "n": 24,
+        "mean_ref": 2.3009166666666663,
+        "mean_gated": 4.999041666666667,
+        "mean_diff": 2.6981249999999997,
+        "ci95_lo": 1.3185187500000002,
+        "ci95_hi": 4.072551041666666,
+        "wilcoxon_p": 0.0004944801330566406
+      }
+    },
+    "excluding_close_relatives": {
+      "vs_ungated": {
+        "n": 18,
+        "mean_ref": 4.646833333333333,
+        "mean_gated": 5.714333333333332,
+        "mean_diff": 1.0675,
+        "ci95_lo": 0.4172027777777778,
+        "ci95_hi": 1.798336111111111,
+        "wilcoxon_p": 0.00157928466796875
+      },
+      "vs_contacts": {
+        "n": 18,
+        "mean_ref": 2.4886666666666666,
+        "mean_gated": 5.714333333333332,
+        "mean_diff": 3.2256666666666667,
+        "ci95_lo": 2.0280416666666667,
+        "ci95_hi": 4.592862499999999,
+        "wilcoxon_p": 7.62939453125e-06
+      }
+    }
+  }
+}

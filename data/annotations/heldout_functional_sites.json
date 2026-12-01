@@ -1,0 +1,1278 @@
+{
+ "_meta": {
+  "site_types": [
+   "Active site",
+   "Binding site",
+   "Calcium binding",
+   "DNA binding",
+   "Metal binding",
+   "Site"
+  ],
+  "panel": "external_ood",
+  "n_accessions": 24,
+  "total_sites": 223
+ },
+ "slug_to_accession": {
+  "ood_ca2": "P00918",
+  "ood_lyz": "P00698",
+  "ood_tryp": "P00760",
+  "ood_gapdh": "P04406",
+  "ood_pgk1": "P00558",
+  "ood_cdk2": "P24941",
+  "ood_pka": "P17612",
+  "ood_abl1": "P00519",
+  "ood_akt1": "P31749",
+  "ood_cdk1": "P06493",
+  "ood_glut1": "P11166",
+  "ood_aqp1": "P29972",
+  "ood_romk": "P48048",
+  "ood_esr1": "P03372",
+  "ood_ar": "P10275",
+  "ood_tbp": "P20226",
+  "ood_jun": "P05412",
+  "ood_groel": "P0A6F5",
+  "ood_hsp60": "P10809",
+  "ood_hsc70": "P11142",
+  "ood_hsp90": "P07900",
+  "ood_neur": "P03468",
+  "ood_hivrt": "P04585",
+  "ood_polio3c": "P03311"
+ },
+ "annotations": {
+  "P00918": {
+   "sequence": "MSHHWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASFK",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 64,
+     "end": 64
+    },
+    {
+     "type": "Binding site",
+     "start": 94,
+     "end": 94
+    },
+    {
+     "type": "Binding site",
+     "start": 96,
+     "end": 96
+    },
+    {
+     "type": "Binding site",
+     "start": 119,
+     "end": 119
+    },
+    {
+     "type": "Binding site",
+     "start": 198,
+     "end": 199
+    },
+    {
+     "type": "Site",
+     "start": 7,
+     "end": 7
+    },
+    {
+     "type": "Site",
+     "start": 62,
+     "end": 62
+    },
+    {
+     "type": "Site",
+     "start": 67,
+     "end": 67
+    },
+    {
+     "type": "Site",
+     "start": 92,
+     "end": 92
+    }
+   ]
+  },
+  "P00698": {
+   "sequence": "MRSLLILVLCFLPLAALGKVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWVAWRNRCKGTDVQAWIRGCRL",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 53,
+     "end": 53
+    },
+    {
+     "type": "Active site",
+     "start": 70,
+     "end": 70
+    },
+    {
+     "type": "Binding site",
+     "start": 119,
+     "end": 119
+    }
+   ]
+  },
+  "P00760": {
+   "sequence": "MKTFIFLALLGAAVAFPVDDDDKIVGGYTCGANTVPYQVSLNSGYHFCGGSLINSQWVVSAAHCYKSGIQVRLGEDNINVVEGNEQFISASKSIVHPSYNSNTLNNDIMLIKLKSAASLNSRVASISLPTSCASAGTQCLISGWGNTKSSGTSYPDVLKCLKAPILSDSSCKSAYPGQITSNMFCAGYLEGGKDSCQGDSGGPVVCSGKLQGIVSWGSGCAQKNKPGVYTKVCNYVSWIKQTIASN",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 63,
+     "end": 63
+    },
+    {
+     "type": "Active site",
+     "start": 107,
+     "end": 107
+    },
+    {
+     "type": "Active site",
+     "start": 200,
+     "end": 200
+    },
+    {
+     "type": "Binding site",
+     "start": 75,
+     "end": 75
+    },
+    {
+     "type": "Binding site",
+     "start": 77,
+     "end": 77
+    },
+    {
+     "type": "Binding site",
+     "start": 80,
+     "end": 80
+    },
+    {
+     "type": "Binding site",
+     "start": 85,
+     "end": 85
+    },
+    {
+     "type": "Binding site",
+     "start": 194,
+     "end": 195
+    },
+    {
+     "type": "Binding site",
+     "start": 197,
+     "end": 198
+    },
+    {
+     "type": "Binding site",
+     "start": 200,
+     "end": 200
+    }
+   ]
+  },
+  "P04406": {
+   "sequence": "MGKVKVGVNGFGRIGRLVTRAAFNSGKVDIVAINDPFIDLNYMVYMFQYDSTHGKFHGTVKAENGKLVINGNPITIFQERDPSKIKWGDAGAEYVVESTGVFTTMEKAGAHLQGGAKRVIISAPSADAPMFVMGVNHEKYDNSLKIISNASCTTNCLAPLAKVIHDNFGIVEGLMTTVHAITATQKTVDGPSGKLWRDGRGALQNIIPASTGAAKAVGKVIPELNGKLTGMAFRVPTANVSVVDLTCRLEKPAKYDDIKKVVKQASEGPLKGILGYTEHQVVSSDFNSDTHSSTFDAGAGIALNDHFVKLISWYDNEFGYSNRVVDLMAHMASKE",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 152,
+     "end": 152
+    },
+    {
+     "type": "Binding site",
+     "start": 13,
+     "end": 14
+    },
+    {
+     "type": "Binding site",
+     "start": 35,
+     "end": 35
+    },
+    {
+     "type": "Binding site",
+     "start": 80,
+     "end": 80
+    },
+    {
+     "type": "Binding site",
+     "start": 122,
+     "end": 122
+    },
+    {
+     "type": "Binding site",
+     "start": 151,
+     "end": 153
+    },
+    {
+     "type": "Binding site",
+     "start": 182,
+     "end": 182
+    },
+    {
+     "type": "Binding site",
+     "start": 211,
+     "end": 212
+    },
+    {
+     "type": "Binding site",
+     "start": 234,
+     "end": 234
+    },
+    {
+     "type": "Binding site",
+     "start": 316,
+     "end": 316
+    },
+    {
+     "type": "Site",
+     "start": 179,
+     "end": 179
+    }
+   ]
+  },
+  "P00558": {
+   "sequence": "MSLSNKLTLDKLDVKGKRVVMRVDFNVPMKNNQITNNQRIKAAVPSIKFCLDNGAKSVVLMSHLGRPDGVPMPDKYSLEPVAVELKSLLGKDVLFLKDCVGPEVEKACANPAAGSVILLENLRFHVEEEGKGKDASGNKVKAEPAKIEAFRASLSKLGDVYVNDAFGTAHRAHSSMVGVNLPQKAGGFLMKKELNYFAKALESPERPFLAILGGAKVADKIQLINNMLDKVNEMIIGGGMAFTFLKVLNNMEIGTSLFDEEGAKIVKDLMSKAEKNGVKITLPVDFVTADKFDENAKTGQATVASGIPAGWMGLDCGPESSKKYAEAVTRAKQIVWNGPVGVFEWEAFARGTKALMDEVVKATSRGCITIIGGGDTATCCAKWNTEDKVSHVSTGGGASLELLEGKVLPGVDALSNI",
+   "sites": [
+    {
+     "type": "Binding site",
+     "start": 23,
+     "end": 23
+    },
+    {
+     "type": "Binding site",
+     "start": 24,
+     "end": 24
+    },
+    {
+     "type": "Binding site",
+     "start": 25,
+     "end": 25
+    },
+    {
+     "type": "Binding site",
+     "start": 26,
+     "end": 26
+    },
+    {
+     "type": "Binding site",
+     "start": 38,
+     "end": 38
+    },
+    {
+     "type": "Binding site",
+     "start": 39,
+     "end": 39
+    },
+    {
+     "type": "Binding site",
+     "start": 62,
+     "end": 62
+    },
+    {
+     "type": "Binding site",
+     "start": 63,
+     "end": 63
+    },
+    {
+     "type": "Binding site",
+     "start": 65,
+     "end": 65
+    },
+    {
+     "type": "Binding site",
+     "start": 66,
+     "end": 66
+    },
+    {
+     "type": "Binding site",
+     "start": 122,
+     "end": 122
+    },
+    {
+     "type": "Binding site",
+     "start": 123,
+     "end": 123
+    },
+    {
+     "type": "Binding site",
+     "start": 170,
+     "end": 170
+    },
+    {
+     "type": "Binding site",
+     "start": 171,
+     "end": 171
+    },
+    {
+     "type": "Binding site",
+     "start": 214,
+     "end": 214
+    },
+    {
+     "type": "Binding site",
+     "start": 214,
+     "end": 214
+    },
+    {
+     "type": "Binding site",
+     "start": 215,
+     "end": 215
+    },
+    {
+     "type": "Binding site",
+     "start": 215,
+     "end": 215
+    },
+    {
+     "type": "Binding site",
+     "start": 215,
+     "end": 215
+    },
+    {
+     "type": "Binding site",
+     "start": 216,
+     "end": 216
+    },
+    {
+     "type": "Binding site",
+     "start": 218,
+     "end": 218
+    },
+    {
+     "type": "Binding site",
+     "start": 219,
+     "end": 219
+    },
+    {
+     "type": "Binding site",
+     "start": 219,
+     "end": 219
+    },
+    {
+     "type": "Binding site",
+     "start": 220,
+     "end": 220
+    },
+    {
+     "type": "Binding site",
+     "start": 220,
+     "end": 220
+    },
+    {
+     "type": "Binding site",
+     "start": 238,
+     "end": 238
+    },
+    {
+     "type": "Binding site",
+     "start": 238,
+     "end": 238
+    },
+    {
+     "type": "Binding site",
+     "start": 239,
+     "end": 239
+    },
+    {
+     "type": "Binding site",
+     "start": 239,
+     "end": 239
+    },
+    {
+     "type": "Binding site",
+     "start": 313,
+     "end": 313
+    },
+    {
+     "type": "Binding site",
+     "start": 313,
+     "end": 313
+    },
+    {
+     "type": "Binding site",
+     "start": 338,
+     "end": 338
+    },
+    {
+     "type": "Binding site",
+     "start": 340,
+     "end": 340
+    },
+    {
+     "type": "Binding site",
+     "start": 343,
+     "end": 343
+    },
+    {
+     "type": "Binding site",
+     "start": 343,
+     "end": 343
+    },
+    {
+     "type": "Binding site",
+     "start": 344,
+     "end": 344
+    },
+    {
+     "type": "Binding site",
+     "start": 344,
+     "end": 344
+    },
+    {
+     "type": "Binding site",
+     "start": 375,
+     "end": 375
+    },
+    {
+     "type": "Binding site",
+     "start": 375,
+     "end": 375
+    },
+    {
+     "type": "Binding site",
+     "start": 376,
+     "end": 376
+    }
+   ]
+  },
+  "P24941": {
+   "sequence": "MENFQKVEKIGEGTYGVVYKARNKLTGEVVALKKIRLDTETEGVPSTAIREISLLKELNHPNIVKLLDVIHTENKLYLVFEFLHQDLKKFMDASALTGIPLPLIKSYLFQLLQGLAFCHSHRVLHRDLKPQNLLINTEGAIKLADFGLARAFGVPVRTYTHEVVTLWYRAPEILLGCKYYSTAVDIWSLGCIFAEMVTRRALFPGDSEIDQLFRIFRTLGTPDEVVWPGVTSMPDYKPSFPKWARQDFSKVVPPLDEDGRSLLSQMLHYDPNKRISAKAALAHPFFQDVTKPVPHLRL",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 127,
+     "end": 127
+    },
+    {
+     "type": "Binding site",
+     "start": 10,
+     "end": 18
+    },
+    {
+     "type": "Binding site",
+     "start": 33,
+     "end": 33
+    },
+    {
+     "type": "Binding site",
+     "start": 81,
+     "end": 83
+    },
+    {
+     "type": "Binding site",
+     "start": 86,
+     "end": 86
+    },
+    {
+     "type": "Binding site",
+     "start": 129,
+     "end": 132
+    },
+    {
+     "type": "Binding site",
+     "start": 132,
+     "end": 132
+    },
+    {
+     "type": "Binding site",
+     "start": 145,
+     "end": 145
+    },
+    {
+     "type": "Binding site",
+     "start": 145,
+     "end": 145
+    },
+    {
+     "type": "Site",
+     "start": 9,
+     "end": 9
+    },
+    {
+     "type": "Site",
+     "start": 88,
+     "end": 89
+    },
+    {
+     "type": "Site",
+     "start": 166,
+     "end": 166
+    }
+   ]
+  },
+  "P17612": {
+   "sequence": "MGNAAAAKKGSEQESVKEFLAKAKEDFLKKWESPAQNTAHLDQFERIKTLGTGSFGRVMLVKHKETGNHYAMKILDKQKVVKLKQIEHTLNEKRILQAVNFPFLVKLEFSFKDNSNLYMVMEYVPGGEMFSHLRRIGRFSEPHARFYAAQIVLTFEYLHSLDLIYRDLKPENLLIDQQGYIQVTDFGFAKRVKGRTWTLCGTPEYLAPEIILSKGYNKAVDWWALGVLIYEMAAGYPPFFADQPIQIYEKIVSGKVRFPSHFSSDLKDLLRNLLQVDLTKRFGNLKNGVNDIKNHKWFATTDWIAIYQRKVEAPFIPKFKGPGDTSNFDDYEEEEIRVSINEKCGKEFSEF",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 167,
+     "end": 167
+    },
+    {
+     "type": "Binding site",
+     "start": 50,
+     "end": 58
+    },
+    {
+     "type": "Binding site",
+     "start": 73,
+     "end": 73
+    },
+    {
+     "type": "Binding site",
+     "start": 122,
+     "end": 128
+    },
+    {
+     "type": "Binding site",
+     "start": 169,
+     "end": 172
+    }
+   ]
+  },
+  "P00519": {
+   "sequence": "MLEICLKLVGCKSKKGLSSSSSCYLEEALQRPVASDFEPQGLSEAARWNSKENLLAGPSENDPNLFVALYDFVASGDNTLSITKGEKLRVLGYNHNGEWCEAQTKNGQGWVPSNYITPVNSLEKHSWYHGPVSRNAAEYLLSSGINGSFLVRESESSPGQRSISLRYEGRVYHYRINTASDGKLYVSSESRFNTLAELVHHHSTVADGLITTLHYPAPKRNKPTVYGVSPNYDKWEMERTDITMKHKLGGGQYGEVYEGVWKKYSLTVAVKTLKEDTMEVEEFLKEAAVMKEIKHPNLVQLLGVCTREPPFYIITEFMTYGNLLDYLRECNRQEVNAVVLLYMATQISSAMEYLEKKNFIHRDLAARNCLVGENHLVKVADFGLSRLMTGDTYTAHAGAKFPIKWTAPESLAYNKFSIKSDVWAFGVLLWEIATYGMSPYPGIDLSQVYELLEKDYRMERPEGCPEKVYELMRACWQWNPSDRPSFAEIHQAFETMFQESSISDEVEKELGKQGVRGAVSTLLQAPELPTKTRTSRRAAEHRDTTDVPEMPHSKGQGESDPLDHEPAVSPLLPRKERGPPEGGLNEDERLLPKDKKTNLFSALIKKKKKTAPTPPKRSSSFREMDGQPERRGAGEEEGRDISNGALAFTPLDTADPAKSPKPSNGAGVPNGALRESGGSGFRSPHLWKKSSTLTSSRLATGEEEGGGSSSKRFLRSCSASCVPHGAKDTEWRSVTLPRDLQSTGRQFDSSTFGGHKSEKPALPRKRAGENRSDQVTRGTVTPPPRLVKKNEEAADEVFKDIMESSPGSSPPNLTPKPLRRQVTVAPASGLPHKEEAGKGSALGTPAAAEPVTPTSKAGSGAPGGTSKGPAEESRVRRHKHSSESPGRDKGKLSRLKPAPPPPPAASAGKAGGKPSQSPSQEAAGEAVLGAKTKATSLVDAVNSDAAKPSQPGEGLKKPVLPATPKPQSAKPSGTPISPAPVPSTLPSASSALAGDQPSSTAFIPLISTRVSLRKTRQPPERIASGAITKGVVLDSTEALCLAISRNSEQMASHSAVLEAGKNLYTFCVSYVDSIQQMRNKFAFREAINKLENNLRELQICPATAGSGPAATQDFSKLLSSVKEISDIVQR",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 363,
+     "end": 363
+    },
+    {
+     "type": "Binding site",
+     "start": 248,
+     "end": 256
+    },
+    {
+     "type": "Binding site",
+     "start": 271,
+     "end": 271
+    },
+    {
+     "type": "Binding site",
+     "start": 316,
+     "end": 322
+    },
+    {
+     "type": "Site",
+     "start": 26,
+     "end": 27
+    }
+   ]
+  },
+  "P31749": {
+   "sequence": "MSDVAIVKEGWLHKRGEYIKTWRPRYFLLKNDGTFIGYKERPQDVDQREAPLNNFSVAQCQLMKTERPRPNTFIIRCLQWTTVIERTFHVETPEEREEWTTAIQTVADGLKKQEEEEMDFRSGSPSDNSGAEEMEVSLAKPKHRVTMNEFEYLKLLGKGTFGKVILVKEKATGRYYAMKILKKEVIVAKDEVAHTLTENRVLQNSRHPFLTALKYSFQTHDRLCFVMEYANGGELFFHLSRERVFSEDRARFYGAEIVSALDYLHSEKNVVYRDLKLENLMLDKDGHIKITDFGLCKEGIKDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHEKLFELILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRLGGGSEDAKEIMQHRFFAGIVWQHVYEKKLSPPFKPQVTSETDTRYFDEEFTAQMITITPPDQDDSMECVDSERRPHFPQFSYSASGTA",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 274,
+     "end": 274
+    },
+    {
+     "type": "Binding site",
+     "start": 14,
+     "end": 19
+    },
+    {
+     "type": "Binding site",
+     "start": 23,
+     "end": 25
+    },
+    {
+     "type": "Binding site",
+     "start": 53,
+     "end": 53
+    },
+    {
+     "type": "Binding site",
+     "start": 86,
+     "end": 86
+    },
+    {
+     "type": "Binding site",
+     "start": 156,
+     "end": 164
+    },
+    {
+     "type": "Binding site",
+     "start": 179,
+     "end": 179
+    },
+    {
+     "type": "Site",
+     "start": 462,
+     "end": 462
+    }
+   ]
+  },
+  "P06493": {
+   "sequence": "MEDYTKIEKIGEGTYGVVYKGRHKTTGQVVAMKKIRLESEEEGVPSTAIREISLLKELRHPNIVSLQDVLMQDSRLYLIFEFLSMDLKKYLDSIPPGQYMDSSLVKSYLYQILQGIVFCHSRRVLHRDLKPQNLLIDDKGTIKLADFGLARAFGIPIRVYTHEVVTLWYRSPEVLLGSARYSTPVDIWSIGTIFAELATKKPLFHGDSEIDQLFRIFRALGTPNNEVWPEVESLQDYKNTFPKWKPGSLASHVKNLDENGLDLLSKMLIYDPAKRISGKMALNHPYFNDLDNQIKKM",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 128,
+     "end": 128
+    },
+    {
+     "type": "Binding site",
+     "start": 10,
+     "end": 18
+    },
+    {
+     "type": "Binding site",
+     "start": 33,
+     "end": 33
+    }
+   ]
+  },
+  "P11166": {
+   "sequence": "MEPSSKKLTGRLMLAVGGAVLGSLQFGYNTGVINAPQKVIEEFYNQTWVHRYGESILPTTLTTLWSLSVAIFSVGGMIGSFSVGLFVNRFGRRNSMLMMNLLAFVSAVLMGFSKLGKSFEMLILGRFIIGVYCGLTTGFVPMYVGEVSPTALRGALGTLHQLGIVVGILIAQVFGLDSIMGNKDLWPLLLSIIFIPALLQCIVLPFCPESPRFLLINRNEENRAKSVLKKLRGTADVTHDLQEMKEESRQMMREKKVTILELFRSPAYRQPILIAVVLQLSQQLSGINAVFYYSTSIFEKAGVQQPVYATIGSGIVNTAFTVVSLFVVERAGRRTLHLIGLAGMAGCAILMTIALALLEQLPWMSYLSIVAIFGFVAFFEVGPGPIPWFIVAELFSQGPRPAAIAVAGFSNWTSNFIVGMCFQYVEQLCGPYVFIIFTVLLVLFFIFTYFKVPETKGRTFDEIASGFRQGGASQSDKTPEELFHPLGADSQV",
+   "sites": [
+    {
+     "type": "Binding site",
+     "start": 137,
+     "end": 137
+    },
+    {
+     "type": "Binding site",
+     "start": 282,
+     "end": 283
+    },
+    {
+     "type": "Binding site",
+     "start": 282,
+     "end": 282
+    },
+    {
+     "type": "Binding site",
+     "start": 288,
+     "end": 288
+    },
+    {
+     "type": "Binding site",
+     "start": 317,
+     "end": 317
+    },
+    {
+     "type": "Binding site",
+     "start": 380,
+     "end": 380
+    },
+    {
+     "type": "Binding site",
+     "start": 388,
+     "end": 388
+    },
+    {
+     "type": "Binding site",
+     "start": 411,
+     "end": 411
+    },
+    {
+     "type": "Site",
+     "start": 411,
+     "end": 411
+    }
+   ]
+  },
+  "P29972": {
+   "sequence": "MASEFKKKLFWRAVVAEFLATTLFVFISIGSALGFKYPVGNNQTAVQDNVKVSLAFGLSIATLAQSVGHISGAHLNPAVTLGLLLSCQISIFRALMYIIAQCVGAIVATAILSGITSSLTGNSLGRNDLADGVNSGQGLGIEIIGTLQLVLCVLATTDRRRRDLGGSAPLAIGLSVALGHLLAIDYTGCGINPARSFGSAVITHNFSNHWIFWVGPFIGGALAVLIYDFILAPRSSDLTDRVKVWTSGQVEEYDLDADDINSRVEMKPK",
+   "sites": [
+    {
+     "type": "Site",
+     "start": 189,
+     "end": 189
+    }
+   ]
+  },
+  "P48048": {
+   "sequence": "MNASSRNVFDTLIRVLTESMFKHLRKWVVTRFFGHSRQRARLVSKDGRCNIEFGNVEAQSRFIFFVDIWTTVLDLKWRYKMTIFITAFLGSWFFFGLLWYAVAYIHKDLPEFHPSANHTPCVENINGLTSAFLFSLETQVTIGYGFRCVTEQCATAIFLLIFQSILGVIINSFMCGAILAKISRPKKRAKTITFSKNAVISKRGGKLCLLIRVANLRKSLLIGSHIYGKLLKTTVTPEGETIILDQININFVVDAGNENLFFISPLTIYHVIDHNSPFFHMAAETLLQQDFELVVFLDGTVESTSATCQVRTSYVPEEVLWGYRFAPIVSKTKEGKYRVDFHNFSKTVEVETPHCAMCLYNEKDVRARMKRGYDNPNFILSEVNETDDTKM",
+   "sites": [
+    {
+     "type": "Binding site",
+     "start": 223,
+     "end": 230
+    },
+    {
+     "type": "Site",
+     "start": 171,
+     "end": 171
+    }
+   ]
+  },
+  "P03372": {
+   "sequence": "MTMTLHTKASGMALLHQIQGNELEPLNRPQLKIPLERPLGEVYLDSSKPAVYNYPEGAAYEFNAAAAANAQVYGQTGLPYGPGSEAAAFGSNGLGGFPPLNSVSPSPLMLLHPPPQLSPFLQPHGQQVPYYLENEPSGYTVREAGPPAFYRPNSDNRRQGGRERLASTNDKGSMAMESAKETRYCAVCNDYASGYHYGVWSCEGCKAFFKRSIQGHNDYMCPATNQCTIDKNRRKSCQACRLRKCYEVGMMKGGIRKDRRGGRMLKHKRQRDDGEGRGEVGSAGDMRAANLWPSPLMIKRSKKNSLALSLTADQMVSALLDAEPPILYSEYDPTRPFSEASMMGLLTNLADRELVHMINWAKRVPGFVDLTLHDQVHLLECAWLEILMIGLVWRSMEHPGKLLFAPNLLLDRNQGKCVEGMVEIFDMLLATSSRFRMMNLQGEEFVCLKSIILLNSGVYTFLSSTLKSLEEKDHIHRVLDKITDTLIHLMAKAGLTLQQQHQRLAQLLLILSHIRHMSNKGMEHLYSMKCKNVVPLYDLLLEMLDAHRLHAPTSRGGASVEETDQSHLATAGSTSSHSLQKYYITGEAEGFPATV",
+   "sites": [
+    {
+     "type": "DNA binding",
+     "start": 185,
+     "end": 250
+    },
+    {
+     "type": "Binding site",
+     "start": 353,
+     "end": 353
+    },
+    {
+     "type": "Binding site",
+     "start": 394,
+     "end": 394
+    },
+    {
+     "type": "Binding site",
+     "start": 524,
+     "end": 524
+    }
+   ]
+  },
+  "P10275": {
+   "sequence": "MEVQLGLGRVYPRPPSKTYRGAFQNLFQSVREVIQNPGPRHPEAASAAPPGASLLLLQQQQQQQQQQQQQQQQQQQQQQQETSPRQQQQQQGEDGSPQAHRRGPTGYLVLDEEQQPSQPQSALECHPERGCVPEPGAAVAASKGLPQQLPAPPDEDDSAAPSTLSLLGPTFPGLSSCSADLKDILSEASTMQLLQQQQQEAVSEGSSSGRAREASGAPTSSKDNYLGGTSTISDNAKELCKAVSVSMGLGVEALEHLSPGEQLRGDCMYAPLLGVPPAVRPTPCAPLAECKGSLLDDSAGKSTEDTAEYSPFKGGYTKGLEGESLGCSGSAAAGSSGTLELPSTLSLYKSGALDEAAAYQSRDYYNFPLALAGPPPPPPPPHPHARIKLENPLDYGSAWAAAAAQCRYGDLASLHGAGAAGPGSGSPSAAASSSWHTLFTAEEGQLYGPCGGGGGGGGGGGGGGGGGGGGGGGEAGAVAPYGYTRPPQGLAGQESDFTAPDVWYPGGMVSRVPYPSPTCVKSEMGPWMDSYSGPYGDMRLETARDHVLPIDYYFPPQKTCLICGDEASGCHYGALTCGSCKVFFKRAAEGKQKYLCASRNDCTIDKFRRKNCPSCRLRKCYEAGMTLGARKLKKLGNLKLQEEGEASSTTSPTEETTQKLTVSHIEGYECQPIFLNVLEAIEPGVVCAGHDNNQPDSFAALLSSLNELGERQLVHVVKWAKALPGFRNLHVDDQMAVIQYSWMGLMVFAMGWRSFTNVNSRMLYFAPDLVFNEYRMHKSRMYSQCVRMRHLSQEFGWLQITPQEFLCMKALLLFSIIPVDGLKNQKFFDELRMNYIKELDRIIACKRKNPTSCSRRFYQLTKLLDSVQPIARELHQFTFDLLIKSHMVSVDFPEMMAEIISVQVPKILSGKVKPIYFHTQ",
+   "sites": [
+    {
+     "type": "DNA binding",
+     "start": 560,
+     "end": 632
+    },
+    {
+     "type": "Binding site",
+     "start": 706,
+     "end": 706
+    },
+    {
+     "type": "Binding site",
+     "start": 753,
+     "end": 753
+    },
+    {
+     "type": "Binding site",
+     "start": 878,
+     "end": 878
+    },
+    {
+     "type": "Site",
+     "start": 721,
+     "end": 721
+    },
+    {
+     "type": "Site",
+     "start": 898,
+     "end": 898
+    }
+   ]
+  },
+  "P20226": {
+   "sequence": "MDQNNSLPPYAQGLASPQGAMTPGIPIFSPMMPYGTGLTPQPIQNTNSLSILEEQQRQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQAVAAAAVQQSTSQQATQGTSGQAPQLFHSQTLTTAPLPGTTPLYPSPMTPMTPITPATPASESSGIVPQLQNIVSTVNLGCKLDLKTIALRARNAEYNPKRFAAVIMRIREPRTTALIFSSGKMVCTGAKSEEQSRLAARKYARVVQKLGFPAKFLDFKIQNMVGSCDVKFPIRLEGLVLTHQQFSSYEPELFPGLIYRMIKPRIVLLIFVSGKVVLTGAKVRAEIYEAFENIYPILKGFRKTT",
+   "sites": [
+    {
+     "type": "Binding site",
+     "start": 167,
+     "end": 167
+    },
+    {
+     "type": "Binding site",
+     "start": 203,
+     "end": 203
+    },
+    {
+     "type": "Binding site",
+     "start": 218,
+     "end": 218
+    },
+    {
+     "type": "Binding site",
+     "start": 257,
+     "end": 257
+    },
+    {
+     "type": "Binding site",
+     "start": 294,
+     "end": 294
+    }
+   ]
+  },
+  "P05412": {
+   "sequence": "MTAKMETTFYDDALNASFLPSESGPYGYSNPKILKQSMTLNLADPVGSLKPHLRAKNSDLLTSPDVGLLKLASPELERLIIQSSNGHITTTPTPTQFLCPKNVTDEQEGFAEGFVRALAELHSQNTLPSVTSAAQPVNGAGMVAPAVASVAGGSGSGGFSASLHSEPPVYANLSNFNPGALSSGGGAPSYGAAGLAFPAQPQQQQQPPHHLPQQMPVQHPRLQALKEEPQTVPEMPGETPPLSPIDMESQERIKAERKRMRNRIAASKCRKRKLERIARLEEKVKTLKAQNSELASTANMLREQVAQLKQKVMNHVNSGCQLMLTQQLQTF",
+   "sites": [
+    {
+     "type": "Site",
+     "start": 272,
+     "end": 272
+    }
+   ]
+  },
+  "P0A6F5": {
+   "sequence": "MAAKDVKFGNDARVKMLRGVNVLADAVKVTLGPKGRNVVLDKSFGAPTITKDGVSVAREIELEDKFENMGAQMVKEVASKANDAAGDGTTTATVLAQAIITEGLKAVAAGMNPMDLKRGIDKAVTAAVEELKALSVPCSDSKAIAQVGTISANSDETVGKLIAEAMDKVGKEGVITVEDGTGLQDELDVVEGMQFDRGYLSPYFINKPETGAVELESPFILLADKKISNIREMLPVLEAVAKAGKPLLIIAEDVEGEALATLVVNTMRGIVKVAAVKAPGFGDRRKAMLQDIATLTGGTVISEEIGMELEKATLEDLGQAKRVVINKDTTTIIDGVGEEAAIQGRVAQIRQQIEEATSDYDREKLQERVAKLAGGVAVIKVGAATEVEMKEKKARVEDALHATRAAVEEGVVAGGGVALIRVASKLADLRGQNEDQNVGIKVALRAMEAPLRQIVLNCGEEPSVVANTVKGGDGNYGYNAATEEYGNMIDMGILDPTKVTRSALQYAASVAGLMITTECMVTDLPKNDAADLGAAGGMGGMGGMGGMM",
+   "sites": [
+    {
+     "type": "Binding site",
+     "start": 30,
+     "end": 33
+    },
+    {
+     "type": "Binding site",
+     "start": 51,
+     "end": 51
+    },
+    {
+     "type": "Binding site",
+     "start": 87,
+     "end": 91
+    },
+    {
+     "type": "Binding site",
+     "start": 415,
+     "end": 415
+    },
+    {
+     "type": "Binding site",
+     "start": 479,
+     "end": 481
+    },
+    {
+     "type": "Binding site",
+     "start": 495,
+     "end": 495
+    }
+   ]
+  },
+  "P10809": {
+   "sequence": "MLRLPTVFRQMRPVSRVLAPHLTRAYAKDVKFGADARALMLQGVDLLADAVAVTMGPKGRTVIIEQSWGSPKVTKDGVTVAKSIDLKDKYKNIGAKLVQDVANNTNEEAGDGTTTATVLARSIAKEGFEKISKGANPVEIRRGVMLAVDAVIAELKKQSKPVTTPEEIAQVATISANGDKEIGNIISDAMKKVGRKGVITVKDGKTLNDELEIIEGMKFDRGYISPYFINTSKGQKCEFQDAYVLLSEKKISSIQSIVPALEIANAHRKPLVIIAEDVDGEALSTLVLNRLKVGLQVVAVKAPGFGDNRKNQLKDMAIATGGAVFGEEGLTLNLEDVQPHDLGKVGEVIVTKDDAMLLKGKGDKAQIEKRIQEIIEQLDVTTSEYEKEKLNERLAKLSDGVAVLKVGGTSDVEVNEKKDRVTDALNATRAAVEEGIVLGGGCALLRCIPALDSLTPANEDQKIGIEIIKRTLKIPAMTIAKNAGVEGSLIVEKIMQSSSEVGYDAMAGDFVNMVEKGIIDPTKVVRTALLDAAGVASLLTTAEVVVTEIPKEEKDPGMGAMGGMGGGMGGGMF",
+   "sites": [
+    {
+     "type": "Binding site",
+     "start": 75,
+     "end": 75
+    },
+    {
+     "type": "Binding site",
+     "start": 111,
+     "end": 115
+    },
+    {
+     "type": "Binding site",
+     "start": 440,
+     "end": 440
+    },
+    {
+     "type": "Binding site",
+     "start": 520,
+     "end": 520
+    }
+   ]
+  },
+  "P11142": {
+   "sequence": "MSKGPAVGIDLGTTYSCVGVFQHGKVEIIANDQGNRTTPSYVAFTDTERLIGDAAKNQVAMNPTNTVFDAKRLIGRRFDDAVVQSDMKHWPFMVVNDAGRPKVQVEYKGETKSFYPEEVSSMVLTKMKEIAEAYLGKTVTNAVVTVPAYFNDSQRQATKDAGTIAGLNVLRIINEPTAAAIAYGLDKKVGAERNVLIFDLGGGTFDVSILTIEDGIFEVKSTAGDTHLGGEDFDNRMVNHFIAEFKRKHKKDISENKRAVRRLRTACERAKRTLSSSTQASIEIDSLYEGIDFYTSITRARFEELNADLFRGTLDPVEKALRDAKLDKSQIHDIVLVGGSTRIPKIQKLLQDFFNGKELNKSINPDEAVAYGAAVQAAILSGDKSENVQDLLLLDVTPLSLGIETAGGVMTVLIKRNTTIPTKQTQTFTTYSDNQPGVLIQVYEGERAMTKDNNLLGKFELTGIPPAPRGVPQIEVTFDIDANGILNVSAVDKSTGKENKITITNDKGRLSKEDIERMVQEAEKYKAEDEKQRDKVSSKNSLESYAFNMKATVEDEKLQGKINDEDKQKILDKCNEIINWLDKNQTAEKEEFEHQQKELEKVCNPIITKLYQSAGGMPGGMPGGFPGGGAPPSGGASSGPTIEEVD",
+   "sites": [
+    {
+     "type": "Binding site",
+     "start": 12,
+     "end": 15
+    },
+    {
+     "type": "Binding site",
+     "start": 14,
+     "end": 14
+    },
+    {
+     "type": "Binding site",
+     "start": 15,
+     "end": 15
+    },
+    {
+     "type": "Binding site",
+     "start": 71,
+     "end": 71
+    },
+    {
+     "type": "Binding site",
+     "start": 202,
+     "end": 204
+    },
+    {
+     "type": "Binding site",
+     "start": 202,
+     "end": 202
+    },
+    {
+     "type": "Binding site",
+     "start": 268,
+     "end": 275
+    },
+    {
+     "type": "Binding site",
+     "start": 268,
+     "end": 268
+    },
+    {
+     "type": "Binding site",
+     "start": 271,
+     "end": 271
+    },
+    {
+     "type": "Binding site",
+     "start": 275,
+     "end": 275
+    },
+    {
+     "type": "Binding site",
+     "start": 339,
+     "end": 342
+    },
+    {
+     "type": "Binding site",
+     "start": 339,
+     "end": 339
+    }
+   ]
+  },
+  "P07900": {
+   "sequence": "MPEETQTQDQPMEEEEVETFAFQAEIAQLMSLIINTFYSNKEIFLRELISNSSDALDKIRYESLTDPSKLDSGKELHINLIPNKQDRTLTIVDTGIGMTKADLINNLGTIAKSGTKAFMEALQAGADISMIGQFGVGFYSAYLVAEKVTVITKHNDDEQYAWESSAGGSFTVRTDTGEPMGRGTKVILHLKEDQTEYLEERRIKEIVKKHSQFIGYPITLFVEKERDKEVSDDEAEEKEDKEEEKEKEEKESEDKPEIEDVGSDEEEEKKDGDKKKKKKIKEKYIDQEELNKTKPIWTRNPDDITNEEYGEFYKSLTNDWEDHLAVKHFSVEGQLEFRALLFVPRRAPFDLFENRKKKNNIKLYVRRVFIMDNCEELIPEYLNFIRGVVDSEDLPLNISREMLQQSKILKVIRKNLVKKCLELFTELAEDKENYKKFYEQFSKNIKLGIHEDSQNRKKLSELLRYYTSASGDEMVSLKDYCTRMKENQKHIYYITGETKDQVANSAFVERLRKHGLEVIYMIEPIDEYCVQQLKEFEGKTLVSVTKEGLELPEDEEEKKKQEEKKTKFENLCKIMKDILEKKVEKVVVSNRLVTSPCCIVTSTYGWTANMERIMKAQALRDNSTMGYMAAKKHLEINPDHSIIETLRQKAEADKNDKSVKDLVILLYETALLSSGFSLEDPQTHANRIYRMIKLGLGIDEDDPTADDTSAAVTEEMPPLEGDDDTSRMEEVD",
+   "sites": [
+    {
+     "type": "Binding site",
+     "start": 51,
+     "end": 51
+    },
+    {
+     "type": "Binding site",
+     "start": 93,
+     "end": 93
+    },
+    {
+     "type": "Binding site",
+     "start": 112,
+     "end": 112
+    },
+    {
+     "type": "Binding site",
+     "start": 138,
+     "end": 138
+    },
+    {
+     "type": "Binding site",
+     "start": 400,
+     "end": 400
+    }
+   ]
+  },
+  "P03468": {
+   "sequence": "MNPNQKIITIGSICLVVGLISLILQIGNIISIWISHSIQTGSQNHTGICNQNIITYKNSTWVKDTTSVILTGNSSLCPIRGWAIYSKDNSIRIGSKGDVFVIREPFISCSHLECRTFFLTQGALLNDKHSNGTVKDRSPYRALMSCPVGEAPSPYNSRFESVAWSASACHDGMGWLTIGISGPDNGAVAVLKYNGIITETIKSWRKKILRTQESECACVNGSCFTIMTDGPSDGLASYKIFKIEKGKVTKSIELNAPNSHYEECSCYPDTGKVMCVCRDNWHGSNRPWVSFDQNLDYQIGYICSGVFGDNPRPEDGTGSCGPVYVDGANGVKGFSYRYGNGVWIGRTKSHSSRHGFEMIWDPNGWTETDSKFSVRQDVVAMTDWSGYSGSFVQHPELTGLDCMRPCFWVELIRGRPKEKTIWTSASSISFCGVNSDTVDWSWPDGAELPFSIDK",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 136,
+     "end": 136
+    },
+    {
+     "type": "Active site",
+     "start": 387,
+     "end": 387
+    },
+    {
+     "type": "Binding site",
+     "start": 103,
+     "end": 103
+    },
+    {
+     "type": "Binding site",
+     "start": 137,
+     "end": 137
+    },
+    {
+     "type": "Binding site",
+     "start": 262,
+     "end": 263
+    },
+    {
+     "type": "Binding site",
+     "start": 278,
+     "end": 278
+    },
+    {
+     "type": "Binding site",
+     "start": 279,
+     "end": 279
+    },
+    {
+     "type": "Binding site",
+     "start": 283,
+     "end": 283
+    },
+    {
+     "type": "Binding site",
+     "start": 309,
+     "end": 309
+    },
+    {
+     "type": "Binding site",
+     "start": 329,
+     "end": 329
+    },
+    {
+     "type": "Binding site",
+     "start": 353,
+     "end": 353
+    }
+   ]
+  },
+  "P04585": {
+   "sequence": "MGARASVLSGGELDRWEKIRLRPGGKKKYKLKHIVWASRELERFAVNPGLLETSEGCRQILGQLQPSLQTGSEELRSLYNTVATLYCVHQRIEIKDTKEALDKIEEEQNKSKKKAQQAAADTGHSNQVSQNYPIVQNIQGQMVHQAISPRTLNAWVKVVEEKAFSPEVIPMFSALSEGATPQDLNTMLNTVGGHQAAMQMLKETINEEAAEWDRVHPVHAGPIAPGQMREPRGSDIAGTTSTLQEQIGWMTNNPPIPVGEIYKRWIILGLNKIVRMYSPTSILDIRQGPKEPFRDYVDRFYKTLRAEQASQEVKNWMTETLLVQNANPDCKTILKALGPAATLEEMMTACQGVGGPGHKARVLAEAMSQVTNSATIMMQRGNFRNQRKIVKCFNCGKEGHTARNCRAPRKKGCWKCGKEGHQMKDCTERQANFLREDLAFLQGKAREFSSEQTRANSPTRRELQVWGRDNNSPSEAGADRQGTVSFNFPQVTLWQRPLVTIKIGGQLKEALLDTGADDTVLEEMSLPGRWKPKMIGGIGGFIKVRQYDQILIEICGHKAIGTVLVGPTPVNIIGRNLLTQIGCTLNFPISPIETVPVKLKPGMDGPKVKQWPLTEEKIKALVEICTEMEKEGKISKIGPENPYNTPVFAIKKKDSTKWRKLVDFRELNKRTQDFWEVQLGIPHPAGLKKKKSVTVLDVGDAYFSVPLDEDFRKYTAFTIPSINNETPGIRYQYNVLPQGWKGSPAIFQSSMTKILEPFRKQNPDIVIYQYMDDLYVGSDLEIGQHRTKIEELRQHLLRWGLTTPDKKHQKEPPFLWMGYELHPDKWTVQPIVLPEKDSWTVNDIQKLVGKLNWASQIYPGIKVRQLCKLLRGTKALTEVIPLTEEAELELAENREILKEPVHGVYYDPSKDLIAEIQKQGQGQWTYQIYQEPFKNLKTGKYARMRGAHTNDVKQLTEAVQKITTESIVIWGKTPKFKLPIQKETWETWWTEYWQATWIPEWEFVNTPPLVKLWYQLEKEPIVGAETFYVDGAANRETKLGKAGYVTNRGRQKVVTLTDTTNQKTELQAIYLALQDSGLEVNIVTDSQYALGIIQAQPDQSESELVNQIIEQLIKKEKVYLAWVPAHKGIGGNEQVDKLVSAGIRKVLFLDGIDKAQDEHEKYHSNWRAMASDFNLPPVVAKEIVASCDKCQLKGEAMHGQVDCSPGIWQLDCTHLEGKVILVAVHVASGYIEAEVIPAETGQETAYFLLKLAGRWPVKTIHTDNGSNFTGATVRAACWWAGIKQEFGIPYNPQSQGVVESMNKELKKIIGQVRDQAEHLKTAVQMAVFIHNFKRKGGIGGYSAGERIVDIIATDIQTKELQKQITKIQNFRVYYRDSRNPLWKGPAKLLWKGEGAVVIQDNSDIKVVPRRKAKIIRDYGKQMAGDDCVASRQDED",
+   "sites": [
+    {
+     "type": "DNA binding",
+     "start": 1370,
+     "end": 1417
+    },
+    {
+     "type": "Active site",
+     "start": 513,
+     "end": 513
+    },
+    {
+     "type": "Binding site",
+     "start": 697,
+     "end": 697
+    },
+    {
+     "type": "Binding site",
+     "start": 772,
+     "end": 772
+    },
+    {
+     "type": "Binding site",
+     "start": 773,
+     "end": 773
+    },
+    {
+     "type": "Binding site",
+     "start": 1030,
+     "end": 1030
+    },
+    {
+     "type": "Binding site",
+     "start": 1065,
+     "end": 1065
+    },
+    {
+     "type": "Binding site",
+     "start": 1085,
+     "end": 1085
+    },
+    {
+     "type": "Binding site",
+     "start": 1136,
+     "end": 1136
+    },
+    {
+     "type": "Binding site",
+     "start": 1159,
+     "end": 1159
+    },
+    {
+     "type": "Binding site",
+     "start": 1163,
+     "end": 1163
+    },
+    {
+     "type": "Binding site",
+     "start": 1187,
+     "end": 1187
+    },
+    {
+     "type": "Binding site",
+     "start": 1190,
+     "end": 1190
+    },
+    {
+     "type": "Binding site",
+     "start": 1211,
+     "end": 1211
+    },
+    {
+     "type": "Binding site",
+     "start": 1263,
+     "end": 1263
+    },
+    {
+     "type": "Binding site",
+     "start": 1299,
+     "end": 1299
+    },
+    {
+     "type": "Site",
+     "start": 132,
+     "end": 133
+    },
+    {
+     "type": "Site",
+     "start": 221,
+     "end": 222
+    },
+    {
+     "type": "Site",
+     "start": 363,
+     "end": 364
+    },
+    {
+     "type": "Site",
+     "start": 377,
+     "end": 378
+    },
+    {
+     "type": "Site",
+     "start": 393,
+     "end": 394
+    },
+    {
+     "type": "Site",
+     "start": 426,
+     "end": 427
+    },
+    {
+     "type": "Site",
+     "start": 432,
+     "end": 433
+    },
+    {
+     "type": "Site",
+     "start": 440,
+     "end": 441
+    },
+    {
+     "type": "Site",
+     "start": 488,
+     "end": 489
+    },
+    {
+     "type": "Site",
+     "start": 587,
+     "end": 588
+    },
+    {
+     "type": "Site",
+     "start": 988,
+     "end": 988
+    },
+    {
+     "type": "Site",
+     "start": 1001,
+     "end": 1001
+    },
+    {
+     "type": "Site",
+     "start": 1027,
+     "end": 1028
+    },
+    {
+     "type": "Site",
+     "start": 1147,
+     "end": 1148
+    }
+   ]
+  },
+  "P03311": {
+   "sequence": "MNTTDCFIAVVNAIKEVRALFLPRTAGKMEFTLHDGEKKVFYSRPNNHDNCWLNTILQLFRYVDEPFFDWVYNSPENLTLEAIKQLEELTGLELREGGPPALVIWNIKHLLHTGIGTASRPSEVCMVDGTDMCLADFHAGIFMKGREHAVFACVTSNGWYAIDDEDFYPWTPDPSDVLVFVPYDQEPLNEGWKASVQRKLKGAGQSSPATGSQNQSGNTGSIINNYYMQQYQNSMDTQLGDNAISGGSNEGSTDTTSTHTTNTQNNDWFSKLASSAFSGLFGALLADKKTEETTLLEDRILTTRNGHTTSTTQSSVGVTFGYATAEDSTSGPNTSGLETRVHQAERFFKMALFDWVPSQNFGHMHKVVLPHEPKGVYGGLVKSYAYMRNGWDVEVTAVGNQFNGGCLLVALVPEMGDISDREKYQLTLYPHQFINPRTNMTAHITVPYVGVNRYDQYKQHRPWTLVVMVVAPLTTNTAGAQQIKVYANIAPTNVHVAGELPSKEGIFPVACSDGYGNMVTTDPKTADPAYGKVYNPPRTALPGRFTNYLDVAEACPTFLMFENVPYVSTRTDGQRLLAKFDVSLAAKHMSNTYLAGLAQYYTQYTGTINLHFMFTGPTDAKARYMVAYVPPGMDAPDNPEEAAHCIHAEWDTGLNSKFTFSIPYISAADYAYTASHEAETTCVQGWVCVYQITHGKADADALVVSASAGKDFELRLPVDARQQTTTTGESADPVTTTVENYGGETQVQRRHHTDVAFVLDRFVKVTVSDNQHTLDVMQAHKDNIVGALLRAATYYFSDLEIAVTHTGKLTWVPNGAPVSALNNTTNPTAYHKGPVTRLALPYTAPHRVLATAYTGTTTYTASARGDLAHLTTTHARHLPTSFNFGAVKAETITELLVRMKRAELYCPRPILPIQPTGDRHKQPLVAPAKQLLNFDLLKLAGDVESNPGPFFFSDVRSNFSKLVETINQMQEDMSTKHGPDFNRLVSAFEELASGVKAIRTGLDEAKPWYKLIKLLSRLSCMAAVAARSKDPVLVAIMLADTGLEILDSTFVVKKISDSLSSLFHVPAPAFSFGAPILLAGLVKVASSFFRSTPEDLERAEKQLKARDINDIFAILKNGEWLVKLILAIRDWIKAWIASEEKFVTMTDLVPGILEKQRDLNDPSKYKDAKEWLDNTRQVCLKSGNVHIANLCKVVAPAPSKSRPEPVVVCLRGKSGQGKSFLANVLAQAISTHLTGRTDSVWYCPPDPDHFDGYNQQTVVVMDDLGQNPDGKDFKYFAQMVSTTGFIPPMASLEDKGKPFSSKVIIATTNLYSGFTPKTMVCPDALNRRFHFDIDVSAKDGYKINNKLDIIKALEDTHTNPVAMFQYDCALLNGMAVEMKRLQQDMFKPQPPLQNVYQLVQEVIERVELHEKVSSHPIFKQISIPSQKSVLYFLIEKGQHEAAIEFFEGMVHDSIKEELRPLIQQTSFVKRAFKRLKENFEIVALCLTLLANIVIMIRETHKRQKMVDDAVNEYIEKANITTDDQTLDEAEKNPLETSGASTVGFRERTLPGQKARDDVNSEPAQPTEEQPQAEGPYAGPLERQRPLKVRAKLPRQEGPYAGPMERQKPLKVKARAPVVKEGPYEGPVKKPVALKVKAKNLIVTESGAPPTDLQKMVMGNTKPVELILDGKTVAICCATGVFGTAYLVPRHLFAEKYDKIMLDGRALTDSDYRVFEFEIKVKGQDMLSDAALMVLHRGNRVRDITKHFRDVARMKKGTPVVGVINNADVGRLIFSGEALTYKDIVVCMDGDTMPGLFAYKAATKAGYCGGAVLAKDGADTFIVGTHSAGGNGVGYCSCVSRSMLLKMKAHIDPEPHHEGLIVDTRDVEERVHVMRKTKLAPTVAHGVFNPEFGPAALSNKDPRLNEGVVLDEVIFSKHKGDTKMSAEDKALFRRCAADYASRLHSVLGTANAPLSIYEAIKGVDGLDAMEPDTAPGLPWALQGKRRGALIDFENGTVGPEVEAALKLMEKREYKFACQTFLKDEIRPMEKVRAGKTRIVDVLPVEHILYTRMMIGRFCAQMHSNNGPQIGSAVGCNPDVDWQRFGTHFAQYRNVWDVDYSAFDANHCSDAMNIMFEEVFRTEFGFHPNAEWILKTLVNTEHAYENKRITVEGGMPSGCSATSIINTILNNIYVLYALRRHYEGVELDTYTMISYGDDIVVASDYDLDFEALKPHFKSLGQTITPADKSDKGFVLGHSITDVTFLKRHFHMDYGTGFYKPVMASKTLEAILSFARRGTIQEKLISVAGLAVHSGPDEYRRLFEPFQGLFEIPSYRSLYLRWVNAVCGDA",
+   "sites": [
+    {
+     "type": "Active site",
+     "start": 51,
+     "end": 51
+    },
+    {
+     "type": "Active site",
+     "start": 148,
+     "end": 148
+    },
+    {
+     "type": "Active site",
+     "start": 163,
+     "end": 163
+    },
+    {
+     "type": "Active site",
+     "start": 1690,
+     "end": 1690
+    },
+    {
+     "type": "Active site",
+     "start": 1728,
+     "end": 1728
+    },
+    {
+     "type": "Active site",
+     "start": 1807,
+     "end": 1807
+    },
+    {
+     "type": "Active site",
+     "start": 2195,
+     "end": 2195
+    },
+    {
+     "type": "Binding site",
+     "start": 1212,
+     "end": 1219
+    },
+    {
+     "type": "Site",
+     "start": 201,
+     "end": 202
+    },
+    {
+     "type": "Site",
+     "start": 286,
+     "end": 287
+    },
+    {
+     "type": "Site",
+     "start": 504,
+     "end": 505
+    },
+    {
+     "type": "Site",
+     "start": 723,
+     "end": 724
+    },
+    {
+     "type": "Site",
+     "start": 930,
+     "end": 931
+    },
+    {
+     "type": "Site",
+     "start": 948,
+     "end": 949
+    },
+    {
+     "type": "Site",
+     "start": 1102,
+     "end": 1103
+    },
+    {
+     "type": "Site",
+     "start": 1420,
+     "end": 1421
+    },
+    {
+     "type": "Site",
+     "start": 1573,
+     "end": 1574
+    },
+    {
+     "type": "Site",
+     "start": 1596,
+     "end": 1597
+    },
+    {
+     "type": "Site",
+     "start": 1620,
+     "end": 1621
+    },
+    {
+     "type": "Site",
+     "start": 1644,
+     "end": 1645
+    },
+    {
+     "type": "Site",
+     "start": 1857,
+     "end": 1858
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1324 @@
+{
+  "panel": [
+    {
+      "name": "PSD-95 (DLG4) PDZ3 domain",
+      "uniprot_acc": "P31016",
+      "organism": "Rattus norvegicus (DLG4_RAT) \u2014 NOT human; human ortholog = P78352 (numbering identical in PDZ3)",
+      "pdb_id": "1BE9",
+      "chains": "A (PDZ3 domain); B = CRIPT C-terminal peptide ligand KQTSV (auth resnums 5-9)",
+      "uniprot_seq_len": 724,
+      "numbering_scheme": "uniprot (P31016) == 1BE9 chain A auth numbering, offset 0 (DBREF maps chain A auth 298-414 to P31016 295-420, identity mapping)",
+      "allosteric_confidence": "medium",
+      "active_confidence": "high",
+      "allosteric_residues": [
+        {
+          "resnum": 372,
+          "scheme": "uniprot",
+          "role": "alpha-B (alpha2) helix His; the SCA PERTURBATION SITE in Lockless & Ranganathan 1999 (binding-specificity residue from which the energetically-coupled network is computed). Also a McLaughlin 2012 sector position. Sits at the allosteric/orthosteric interface (it both contacts the P-2 peptide residue AND anchors the coupling network).",
+          "citation": "Lockless & Ranganathan, Science 1999, 286:295-299 (PMID 10514373); McLaughlin et al. Nature 2012, 491:138-142"
+        },
+        {
+          "resnum": 322,
+          "scheme": "uniprot",
+          "role": "Gly in beta-A/beta-B (GLGF) region; reported in His372-coupled cluster (near-binding-site cluster) per L&R 1999 as summarized in PMC6508479",
+          "citation": "Murciano-Calles, PEDS 2018 31:367 (PMC6508479), summarizing Lockless & Ranganathan 1999"
+        },
+        {
+          "resnum": 329,
+          "scheme": "uniprot",
+          "role": "Gly; energetically coupled to His372 (L&R 1999 cluster) AND a McLaughlin 2012 sector position; cited as a network relay residue",
+          "citation": "Lockless & Ranganathan Science 1999; McLaughlin et al. Nature 2012"
+        },
+        {
+          "resnum": 330,
+          "scheme": "uniprot",
+          "role": "Gly330 McLaughlin 2012 SCA sector position (distal coupling)",
+          "citation": "McLaughlin et al. Nature 2012, 491:138-142"
+        },
+        {
+          "resnum": 336,
+          "scheme": "uniprot",
+          "role": "Ile336 McLaughlin 2012 SCA sector position (distal coupling)",
+          "citation": "McLaughlin et al. Nature 2012, 491:138-142"
+        },
+        {
+          "resnum": 347,
+          "scheme": "uniprot",
+          "role": "Ala; DISTAL coupled residue in His372 cluster (L&R 1999) AND McLaughlin 2012 sector; alpha-A/core distal position",
+          "citation": "Lockless & Ranganathan Science 1999; McLaughlin et al. Nature 2012"
+        },
+        {
+          "resnum": 353,
+          "scheme": "uniprot",
+          "role": "Leu; DISTAL coupled residue in His372 cluster (L&R 1999) AND McLaughlin 2012 sector position",
+          "citation": "Lockless & Ranganathan Science 1999; McLaughlin et al. Nature 2012"
+        },
+        {
+          "resnum": 362,
+          "scheme": "uniprot",
+          "role": "Val; DISTAL coupled residue in His372 cluster (L&R 1999) AND McLaughlin 2012 sector position; classic long-range SCA position",
+          "citation": "Lockless & Ranganathan Science 1999; McLaughlin et al. Nature 2012"
+        },
+        {
+          "resnum": 376,
+          "scheme": "uniprot",
+          "role": "Ala; reported in His372-coupled cluster (near-H372) per L&R 1999 as summarized in PMC6508479",
+          "citation": "Murciano-Calles PEDS 2018 (PMC6508479), summarizing Lockless & Ranganathan 1999"
+        },
+        {
+          "resnum": 380,
+          "scheme": "uniprot",
+          "role": "Lys; reported in His372-coupled cluster per L&R 1999 as summarized in PMC6508479",
+          "citation": "Murciano-Calles PEDS 2018 (PMC6508479), summarizing Lockless & Ranganathan 1999"
+        },
+        {
+          "resnum": 386,
+          "scheme": "uniprot",
+          "role": "Val; DISTAL coupled residue in His372 cluster (L&R 1999) per PMC6508479 summary",
+          "citation": "Murciano-Calles PEDS 2018 (PMC6508479), summarizing Lockless & Ranganathan 1999"
+        },
+        {
+          "resnum": 327,
+          "scheme": "uniprot",
+          "role": "Ile; McLaughlin 2012 SCA sector position (binding-pocket-adjacent sector residue)",
+          "citation": "McLaughlin et al. Nature 2012, 491:138-142"
+        },
+        {
+          "resnum": 375,
+          "scheme": "uniprot",
+          "role": "Ala; McLaughlin 2012 SCA sector position (alpha-B helix)",
+          "citation": "McLaughlin et al. Nature 2012, 491:138-142"
+        },
+        {
+          "resnum": 379,
+          "scheme": "uniprot",
+          "role": "Leu; McLaughlin 2012 SCA sector position (alpha-B helix, binding-pocket-adjacent)",
+          "citation": "McLaughlin et al. Nature 2012, 491:138-142"
+        }
+      ],
+      "active_residues": [
+        {
+          "resnum": 322,
+          "scheme": "uniprot",
+          "role": "Gly of carboxylate-binding GLGF loop (G-L-G-F = 322-323-324-325), in the beta-A/beta-B loop forming the floor of the peptide C-terminus pocket",
+          "source": "Doyle et al. Cell 1996 (1BE9 structure paper); GLGF identity verified from 1BE9 chain A sequence"
+        },
+        {
+          "resnum": 323,
+          "scheme": "uniprot",
+          "role": "Leu323 of GLGF carboxylate-binding loop; backbone amides of GLGF loop H-bond the peptide free carboxylate",
+          "source": "Doyle et al. Cell 1996; verified Leu in 1BE9 chain A"
+        },
+        {
+          "resnum": 324,
+          "scheme": "uniprot",
+          "role": "Gly324 of GLGF carboxylate-binding loop",
+          "source": "Doyle et al. Cell 1996; verified Gly in 1BE9 chain A"
+        },
+        {
+          "resnum": 325,
+          "scheme": "uniprot",
+          "role": "Phe325 of GLGF carboxylate-binding loop; lines hydrophobic S0 pocket accommodating peptide P0 Val",
+          "source": "Doyle et al. Cell 1996; verified Phe in 1BE9 chain A"
+        },
+        {
+          "resnum": 318,
+          "scheme": "uniprot",
+          "role": "Arg318 (loop L1); water-mediated H-bond to bound peptide C-terminal carboxylate",
+          "source": "Harris/Lim 2003 electrostatics; PDZ structural reviews; Arg verified in 1BE9 chain A"
+        },
+        {
+          "resnum": 372,
+          "scheme": "uniprot",
+          "role": "His372 (alpha-B helix); canonical type-I PDZ specificity residue, H-bonds peptide P-2 Thr/Ser hydroxyl (orthosteric). Also listed as an allosteric residue (the SCA perturbation site).",
+          "source": "Doyle et al. Cell 1996; thermodynamic study PMC2527733; His verified in 1BE9 chain A"
+        },
+        {
+          "resnum": 379,
+          "scheme": "uniprot",
+          "role": "Leu379 (alpha-B helix); lines peptide-binding groove between alpha-B and beta-B",
+          "source": "McLaughlin et al. Nature 2012; Leu verified in 1BE9 chain A"
+        },
+        {
+          "resnum": 327,
+          "scheme": "uniprot",
+          "role": "Ile327 (beta-B strand); lines peptide-binding groove / hydrophobic P0 pocket",
+          "source": "McLaughlin et al. Nature 2012; Ile verified in 1BE9 chain A"
+        }
+      ]
+    },
+    {
+      "name": "E. coli dihydrofolate reductase (DHFR, folA)",
+      "uniprot_acc": "P0ABQ4",
+      "organism": "Escherichia coli",
+      "pdb_id": "1RX2",
+      "chains": "A",
+      "uniprot_seq_len": 159,
+      "numbering_scheme": "uniprot == 1RX2 auth, offset 0 (initiator Met retained as residue 1 in canonical seq and structure)",
+      "allosteric_confidence": "medium",
+      "active_confidence": "high",
+      "allosteric_residues": [
+        {
+          "resnum": 9,
+          "scheme": "uniprot",
+          "role": "M20 (Met20) loop N-terminal boundary; dynamic active-site loop = structural core of ms fluctuation/coupling network linking surface to active site (closed/occluded/open in Sawaya & Kraut)",
+          "citation": "Sawaya & Kraut, Biochemistry 1997 36:586 (1RX2); Reynolds, McLaughlin & Ranganathan, Cell 2011 147:1564"
+        },
+        {
+          "resnum": 15,
+          "scheme": "uniprot",
+          "role": "M20 loop (Gly15); donor of interloop H-bond to FG loop (Asp122) stabilizing closed M20 conformation = dynamic coupling element",
+          "citation": "Cameron & Benkovic, Biochemistry 1997 36:15792; Sawaya & Kraut 1997"
+        },
+        {
+          "resnum": 16,
+          "scheme": "uniprot",
+          "role": "M20 loop (Met16); part of ms-motion dynamic network (sector-overlapping per Reynolds 2011 Fig 1)",
+          "citation": "Reynolds, McLaughlin & Ranganathan, Cell 2011; Boehr et al., Science 2006 313:1638"
+        },
+        {
+          "resnum": 17,
+          "scheme": "uniprot",
+          "role": "M20 loop (Glu17); interloop H-bond partner stabilizing closed M20 loop (coupling to FG-loop Asp122)",
+          "citation": "Cameron & Benkovic, Biochemistry 1997 36:15792"
+        },
+        {
+          "resnum": 20,
+          "scheme": "uniprot",
+          "role": "Met20, loop-naming residue; gates cofactor nicotinamide and substrate; conformational switching is the central allosteric/dynamic motion",
+          "citation": "Sawaya & Kraut, Biochemistry 1997 (1RX2); Boehr et al., Science 2006"
+        },
+        {
+          "resnum": 23,
+          "scheme": "uniprot",
+          "role": "M20 loop C-terminal boundary (Asn23); interloop H-bonds (to GH-loop Ser148 in occluded state) controlling loop conformation",
+          "citation": "Sawaya & Kraut 1997; Cameron & Benkovic 1997"
+        },
+        {
+          "resnum": 24,
+          "scheme": "uniprot",
+          "role": "M20 loop C-terminal boundary (Leu24); loop range commonly cited 9-24 (sometimes 9-23)",
+          "citation": "Sawaya & Kraut, Biochemistry 1997 (1RX2)"
+        },
+        {
+          "resnum": 121,
+          "scheme": "uniprot",
+          "role": "Gly121 \u2014 FG loop; PRIMARY validated surface-distal allosteric hotspot. Sector-connected; LOV2 insertion at 120-121 ('DL121') confers light-dependent allosteric control. G121V disrupts catalysis remotely.",
+          "citation": "Reynolds, McLaughlin & Ranganathan, Cell 2011 147:1564 (DL121, Fig 4 & Table S4); Cameron & Benkovic 1997 (G121V)"
+        },
+        {
+          "resnum": 122,
+          "scheme": "uniprot",
+          "role": "Asp122 \u2014 FG loop; acceptor of interloop H-bond from M20-loop (Gly15/Glu17); couples FG-loop surface to active-site loop dynamics",
+          "citation": "Cameron & Benkovic, Biochemistry 1997 36:15792"
+        },
+        {
+          "resnum": 127,
+          "scheme": "uniprot",
+          "role": "Surface insertion hotspot 'DL127' \u2014 LOV2-insertion site, statistically significant light-dependent allosteric regulation (Z>2)",
+          "citation": "Reynolds, McLaughlin & Ranganathan, Cell 2011 147:1564 (Fig 5D, Table S4)"
+        },
+        {
+          "resnum": 134,
+          "scheme": "uniprot",
+          "role": "Surface insertion hotspot 'DL134' \u2014 LOV2-insertion site, statistically significant light-dependent allosteric regulation",
+          "citation": "Reynolds, McLaughlin & Ranganathan, Cell 2011 147:1564 (Fig 5D, Table S4)"
+        },
+        {
+          "resnum": 148,
+          "scheme": "uniprot",
+          "role": "Ser148 \u2014 GH loop; interloop H-bond partner with M20-loop Asn23 stabilizing occluded conformation",
+          "citation": "Sawaya & Kraut 1997; Cameron & Benkovic 1997"
+        }
+      ],
+      "active_residues": [
+        {
+          "resnum": 27,
+          "scheme": "uniprot",
+          "role": "Asp27 \u2014 catalytic/orthosteric: only ionizable active-site group able to protonate substrate N5; UniProt substrate-binding residue",
+          "source": "Howell et al. Science 1986 231:1123; Liu/Hammes-Schiffer PNAS 2014 111:18454; UniProt P0ABQ4 BINDING 27"
+        },
+        {
+          "resnum": 100,
+          "scheme": "uniprot",
+          "role": "Tyr100 \u2014 active-site residue implicated in proton/hydride transfer; electrostatic partner to Asp27. Not a UniProt feature; from the mechanistic primary literature.",
+          "source": "Liu, Hammes-Schiffer, Benkovic et al. PNAS 2014 111:18454"
+        },
+        {
+          "resnum": 5,
+          "scheme": "uniprot",
+          "role": "Ile5 \u2014 substrate (folate/DHF) binding pocket residue",
+          "source": "UniProt P0ABQ4 BINDING 5 /ligand=substrate; Sawaya & Kraut 1997"
+        },
+        {
+          "resnum": 31,
+          "scheme": "uniprot",
+          "role": "Phe31 \u2014 hydrophobic substrate (pterin/pABA) binding-pocket residue contacting folate in 1RX2",
+          "source": "Sawaya & Kraut 1997 (1RX2 active-site contacts)"
+        },
+        {
+          "resnum": 52,
+          "scheme": "uniprot",
+          "role": "Asp52 \u2014 substrate binding residue (folate)",
+          "source": "UniProt P0ABQ4 BINDING 52 /ligand=substrate"
+        },
+        {
+          "resnum": 57,
+          "scheme": "uniprot",
+          "role": "Arg57 \u2014 substrate binding; binds folate glutamate tail (orthosteric)",
+          "source": "UniProt P0ABQ4 BINDING 57 /ligand=substrate; Sawaya & Kraut 1997"
+        },
+        {
+          "resnum": 113,
+          "scheme": "uniprot",
+          "role": "Thr113 \u2014 substrate binding residue",
+          "source": "UniProt P0ABQ4 BINDING 113 /ligand=substrate"
+        },
+        {
+          "resnum": 7,
+          "scheme": "uniprot",
+          "role": "Ala7 \u2014 NADP(+) cofactor binding residue",
+          "source": "UniProt P0ABQ4 BINDING 7 /ligand=NADP(+)"
+        },
+        {
+          "resnum": 44,
+          "scheme": "uniprot",
+          "role": "NADP(+) cofactor binding (45..46 region; Arg44/Arg45 binds 2'-phosphate of NADPH)",
+          "source": "UniProt P0ABQ4 BINDING 45..46 /ligand=NADP(+); Sawaya & Kraut 1997"
+        },
+        {
+          "resnum": 63,
+          "scheme": "uniprot",
+          "role": "NADP(+) cofactor binding residue (63..64 region)",
+          "source": "UniProt P0ABQ4 BINDING 63..64 /ligand=NADP(+)"
+        },
+        {
+          "resnum": 76,
+          "scheme": "uniprot",
+          "role": "NADP(+) cofactor binding residue",
+          "source": "UniProt P0ABQ4 BINDING 76 /ligand=NADP(+)"
+        }
+      ]
+    },
+    {
+      "name": "E. coli Lac repressor (LacI)",
+      "uniprot_acc": "P03023",
+      "organism": "Escherichia coli",
+      "pdb_id": "1EFA (DNA-contact/orthosteric residues); 2P9H (effector-pocket/allosteric residues)",
+      "chains": "1EFA: protein chains C, D (repressed/operator+ONPF bound, full-length from Met1) bound to operator DNA (A/B). 2P9H: chains A, B = core/regulatory domain only (auth 62-330) + IPTG (induced; resolves effector pocket). 1EFA covers the DNA-contact residues and 2P9H the effector-pocket residues.",
+      "uniprot_seq_len": 360,
+      "numbering_scheme": "uniprot (P03023, len 360, Met1 retained) == literature == 1EFA auth (offset 0); 2P9H auth 62-330 also offset 0 to UniProt (the entity-internal frame is auth - 61)",
+      "allosteric_confidence": "high",
+      "active_confidence": "high",
+      "allosteric_residues": [
+        {
+          "resnum": 69,
+          "scheme": "uniprot",
+          "role": "Effector (IPTG) pocket: Ser69 (N-subdomain); water-mediated H-bond network around O6 hydroxyl crosslinking N- and C-subdomains",
+          "citation": "Daber, Sochor & Lewis 2011 J Mol Biol (PMC3202982); Bell & Lewis 2000 Nat Struct Biol"
+        },
+        {
+          "resnum": 79,
+          "scheme": "uniprot",
+          "role": "Effector pocket hydrophobic: Ile79 vdW contact to IPTG isopropyl",
+          "citation": "Daber & Lewis 2011 (PMC3202982); PMC2715899"
+        },
+        {
+          "resnum": 125,
+          "scheme": "uniprot",
+          "role": "Core effector-binding: Asn125, N-subdomain end of IPTG/sugar pocket; mutation alters effector binding and MWC params",
+          "citation": "Sochor/Daber & Lewis, 'Altering Residues N125 and D149...' J Mol Biol (PMID 21928765, PMC3202982)"
+        },
+        {
+          "resnum": 148,
+          "scheme": "uniprot",
+          "role": "Effector pocket: Leu148, between N125 and D149 at N-subdomain end of sugar pocket",
+          "citation": "Daber & Lewis 2011 (PMC3202982)"
+        },
+        {
+          "resnum": 149,
+          "scheme": "uniprot",
+          "role": "Core effector-binding: Asp149, N-subdomain; H-bonds to Ser193; mutation alters sugar binding and allostery",
+          "citation": "Sochor/Daber & Lewis 2011 (PMID 21928765, PMC3202982)"
+        },
+        {
+          "resnum": 161,
+          "scheme": "uniprot",
+          "role": "Effector pocket hydrophobic: Phe161 vdW contact to IPTG isopropyl",
+          "citation": "Daber & Lewis 2011 (PMC3202982); Bell & Lewis 2000"
+        },
+        {
+          "resnum": 191,
+          "scheme": "uniprot",
+          "role": "Effector pocket: Ser191 (C-subdomain), water-mediated H-bond network crosslinking subdomains via IPTG O6",
+          "citation": "Daber & Lewis 2011 (PMC3202982)"
+        },
+        {
+          "resnum": 193,
+          "scheme": "uniprot",
+          "role": "Effector-binding: Ser193 (C-subdomain), H-bonds Asp149; cross-subdomain network transmitting inducer signal",
+          "citation": "Daber & Lewis 2011 (PMC3202982); Bell & Lewis 2000"
+        },
+        {
+          "resnum": 197,
+          "scheme": "uniprot",
+          "role": "Direct IPTG H-bond: Arg197 (C-subdomain) donates H-bond to O2/O3 hydroxyls of galactoside",
+          "citation": "Bell & Lewis 2000 Nat Struct Biol; PMC2715899; 2P9H"
+        },
+        {
+          "resnum": 220,
+          "scheme": "uniprot",
+          "role": "Signature effector residue: Trp220, stacks against sugar ring; classic reporter of induced conformation",
+          "citation": "Bell & Lewis 2000 Nat Struct Biol; 2P9H (IPTG-bound)"
+        },
+        {
+          "resnum": 246,
+          "scheme": "uniprot",
+          "role": "Direct IPTG H-bond: Asn246 (C-subdomain) H-bonds O2/O3 of galactoside",
+          "citation": "Bell & Lewis 2000; PMC2715899; 2P9H"
+        },
+        {
+          "resnum": 274,
+          "scheme": "uniprot",
+          "role": "Direct IPTG H-bond: Asp274 (C-subdomain) H-bonds O2/O3 of galactoside",
+          "citation": "Bell & Lewis 2000; PMC2715899; 2P9H"
+        },
+        {
+          "resnum": 293,
+          "scheme": "uniprot",
+          "role": "Effector pocket hydrophobic: Phe293 vdW contact to IPTG isopropyl",
+          "citation": "Daber & Lewis 2011 (PMC3202982)"
+        },
+        {
+          "resnum": 296,
+          "scheme": "uniprot",
+          "role": "Effector pocket hydrophobic: Leu296 vdW contact to IPTG isopropyl",
+          "citation": "Daber & Lewis 2011 (PMC3202982)"
+        }
+      ],
+      "active_residues": [
+        {
+          "resnum": 6,
+          "scheme": "uniprot",
+          "role": "HTH recognition/DNA contact: Leu6, major-groove base-pair contact (DNA-binding headpiece)",
+          "source": "Kalodimos et al. 2002 (PMC126071); Bell & Lewis 1996"
+        },
+        {
+          "resnum": 16,
+          "scheme": "uniprot",
+          "role": "HTH recognition helix: Ser16 H-bonds operator backbone (major-groove anchoring)",
+          "source": "Kalodimos et al. 2002 (PMC126071); 1EFA"
+        },
+        {
+          "resnum": 17,
+          "scheme": "uniprot",
+          "role": "HTH base-specific recognition: Tyr17 OH H-bonds O6/N7 of guanine at operator bp7",
+          "source": "Kalodimos et al. 2002 (PMC126071); Bell & Lewis 1996; 1EFA"
+        },
+        {
+          "resnum": 18,
+          "scheme": "uniprot",
+          "role": "HTH base-specific recognition: Gln18 specificity, accepts H-bonds from adenine/cytosine at bp6-7",
+          "source": "Kalodimos et al. 2002 (PMC126071); 1EFA"
+        },
+        {
+          "resnum": 19,
+          "scheme": "uniprot",
+          "role": "HTH recognition helix: Thr19 H-bonds operator backbone",
+          "source": "Kalodimos et al. 2002 (PMC126071)"
+        },
+        {
+          "resnum": 21,
+          "scheme": "uniprot",
+          "role": "HTH recognition helix: Ser21 major-groove contact, H-bonds backbone",
+          "source": "Kalodimos et al. 2002 (PMC126071)"
+        },
+        {
+          "resnum": 22,
+          "scheme": "uniprot",
+          "role": "HTH recognition: Arg22 major-groove base/backbone contact",
+          "source": "Kalodimos et al. 2002 (PMC126071); 1EFA"
+        },
+        {
+          "resnum": 25,
+          "scheme": "uniprot",
+          "role": "HTH: Asn25 H-bonds operator backbone, anchors recognition helix",
+          "source": "Kalodimos et al. 2002 (PMC126071)"
+        },
+        {
+          "resnum": 29,
+          "scheme": "uniprot",
+          "role": "HTH: His29 contacts operator major groove",
+          "source": "Kalodimos et al. 2002 (PMC126071)"
+        },
+        {
+          "resnum": 53,
+          "scheme": "uniprot",
+          "role": "Hinge helix (~50-58) minor-groove contact: Ala53 protrudes into operator minor groove at center; couples DNA binding to core/allostery",
+          "source": "Kalodimos et al. 2002 (PMC126071); Bell & Lewis 1996; 1EFA"
+        },
+        {
+          "resnum": 56,
+          "scheme": "uniprot",
+          "role": "Hinge helix: Leu56 intercalates between central C:G base-pair step \u2014 key DNA-distorting/orthosteric contact and allosteric coupling element",
+          "source": "Kalodimos et al. 2002 (PMC126071); Bell & Lewis 1996; 1EFA"
+        },
+        {
+          "resnum": 57,
+          "scheme": "uniprot",
+          "role": "Hinge helix: Ala57 protrudes into operator minor groove",
+          "source": "Kalodimos et al. 2002 (PMC126071)"
+        }
+      ]
+    },
+    {
+      "name": "Human hemoglobin (alpha P69905 + beta P68871), deoxy/T-state tetramer [MERGED RECORD \u2014 split into 2 entries downstream]",
+      "uniprot_acc": "P69905 (alpha / HBA_HUMAN); P68871 (beta / HBB_HUMAN)",
+      "organism": "Homo sapiens",
+      "pdb_id": "2DN2 (deoxy/T-state, 1.25 A); R-state counterpart = 2DN1",
+      "chains": "2DN2: alpha = A,C; beta = B,D (both PDBs are full alpha2beta2 tetramers)",
+      "uniprot_seq_len": "alpha 142 (canonical w/ Met) / 141 (mature, PDB); beta 147 (canonical w/ Met) / 146 (mature, PDB)",
+      "numbering_scheme": "MATURE-PROTEIN numbering (initiator Met cleaved) = PDB 2DN1/2DN2 auth numbering. UniProt position = mature position + 1 for both subunits (UniProt sequences of 142 and 147 residues include Met1).",
+      "allosteric_confidence": "high",
+      "active_confidence": "high",
+      "allosteric_residues": [
+        {
+          "resnum": 141,
+          "scheme": "mature_protein",
+          "role": "ALPHA Arg141(HC3) C-terminal; carboxylate forms inter-dimer T-state salt bridges to alpha2 Asp126/Lys127 (and Val1 alpha-amino) - central cooperativity/quaternary constraint. UniProt 142.",
+          "citation": "UniProt P69905; Perutz Nature 1970; JBC S0021-9258(20)78801-0; IUCr Acta D 2016 PMC4932920"
+        },
+        {
+          "resnum": 126,
+          "scheme": "mature_protein",
+          "role": "ALPHA Asp126(H9); accepts T-state salt bridge from Arg141 of partner alpha. UniProt 127.",
+          "citation": "JBC S0021-9258(20)78801-0 (six T-state salt bridges)"
+        },
+        {
+          "resnum": 127,
+          "scheme": "mature_protein",
+          "role": "ALPHA Lys127(H10); epsilon-amino salt-bridges to alpha-Arg141 carboxyl of opposite alpha (T-state). UniProt 128.",
+          "citation": "JBC S0021-9258(20)78801-0; PubMed 921942"
+        },
+        {
+          "resnum": 1,
+          "scheme": "mature_protein",
+          "role": "ALPHA Val1(NA1) N-terminal alpha-amino; T-state salt bridge to alpha-Arg141 carboxyl; CO2/Bohr contribution. UniProt 2 (Met removed).",
+          "citation": "UniProt P69905 CHAIN 2..142; IUCr Acta D 2016 PMC4932920"
+        },
+        {
+          "resnum": 40,
+          "scheme": "mature_protein",
+          "role": "ALPHA Lys40(C6); inter-subunit salt bridge to beta His146(HC3) in T-state. UniProt 41.",
+          "citation": "IUCr Acta D 2016 PMC4932920; JBC S0021-9258(20)78801-0"
+        },
+        {
+          "resnum": 122,
+          "scheme": "mature_protein",
+          "role": "ALPHA His122(H5); minor Bohr proton group (debated). UniProt 123. LOWER confidence.",
+          "citation": "Perutz Bohr-effect model; IUCr Acta D 2016 PMC4932920"
+        },
+        {
+          "resnum": 38,
+          "scheme": "mature_protein",
+          "role": "ALPHA Thr38(C3); alpha1-beta2 SWITCH region; beta97His packs alpha38/alpha41 in R. UniProt 39.",
+          "citation": "Baldwin & Chothia JMB 1979; JBC S0021-9258(18)95441-4"
+        },
+        {
+          "resnum": 41,
+          "scheme": "mature_protein",
+          "role": "ALPHA Thr41(C6); alpha1-beta2 SWITCH; beta97His between alpha44/alpha41 (T) vs alpha41/alpha38 (R). UniProt 42.",
+          "citation": "Baldwin & Chothia 1979; JBC S0021-9258(18)95441-4"
+        },
+        {
+          "resnum": 42,
+          "scheme": "mature_protein",
+          "role": "ALPHA Tyr42(C7); alpha1-beta2 SWITCH H-bond donor to beta Asp99 in deoxy/T (key T-stabilizing inter-dimer contact). UniProt 43.",
+          "citation": "Baldwin & Chothia 1979; JBC S0021-9258(18)95441-4"
+        },
+        {
+          "resnum": 44,
+          "scheme": "mature_protein",
+          "role": "ALPHA Pro44(CD2); alpha1-beta2 SWITCH; beta97His between alpha44/alpha41 in deoxy. UniProt 45.",
+          "citation": "Baldwin & Chothia 1979; Biophys J S0006-3495(02)75665-8"
+        },
+        {
+          "resnum": 94,
+          "scheme": "mature_protein",
+          "role": "ALPHA Asp94(G1); alpha1-beta2 FLEXIBLE JOINT/hinge H-bond to beta Trp37 (pivot of quaternary motion). UniProt 95.",
+          "citation": "Baldwin & Chothia 1979; JBC S0021-9258(18)95441-4"
+        },
+        {
+          "resnum": 2,
+          "scheme": "mature_protein",
+          "role": "BETA His2(NA2); 2,3-BPG pocket residue (with Val1, Lys82, His143). UniProt 3; BINDING (2R)-2,3-bisphosphoglycerate.",
+          "citation": "UniProt P68871 BINDING pos3; Arnone Nature 1972"
+        },
+        {
+          "resnum": 82,
+          "scheme": "mature_protein",
+          "role": "BETA Lys82(EF6); central 2,3-BPG epsilon-amino binding residue. UniProt 83; BINDING 2,3-BPG.",
+          "citation": "UniProt P68871 BINDING pos83; Arnone 1972"
+        },
+        {
+          "resnum": 143,
+          "scheme": "mature_protein",
+          "role": "BETA His143(H21); 2,3-BPG binding AND Bohr proton group; UniProt SITE '2,3-BPG and Bohr effect'. UniProt 144; BINDING 2,3-BPG.",
+          "citation": "UniProt P68871 BINDING/SITE pos144; Arnone 1972; Perutz"
+        },
+        {
+          "resnum": 1,
+          "scheme": "mature_protein",
+          "role": "BETA Val1(NA1) N-terminal alpha-amino; 2,3-BPG anion pocket residue. UniProt 2; BINDING 2,3-BPG.",
+          "citation": "UniProt P68871 BINDING pos2; CHAIN 2..147"
+        },
+        {
+          "resnum": 146,
+          "scheme": "mature_protein",
+          "role": "BETA His146(HC3) C-terminal; PRINCIPAL Bohr group; T-state imidazole salt-bridges to intra-chain Asp94 and to alpha Lys40 - dominant C-terminal cooperativity constraint. UniProt 147 (last residue).",
+          "citation": "UniProt P68871; Perutz Nature 1970; PNAS Hb Cowtown 1984; IUCr Acta D 2016 PMC4932920"
+        },
+        {
+          "resnum": 94,
+          "scheme": "mature_protein",
+          "role": "BETA Asp94(FG1); acceptor of His146 imidazole T-state salt bridge (on/off switch of C-terminal constraint). UniProt 95.",
+          "citation": "Perutz Nature 1970; IUCr Acta D 2016 PMC4932920"
+        },
+        {
+          "resnum": 145,
+          "scheme": "mature_protein",
+          "role": "BETA Tyr145(HC2); penultimate C-terminal; anchors segment carrying His146 - cooperativity transmission. UniProt 146.",
+          "citation": "Perutz C-terminal constraint model; Baldwin & Chothia 1979"
+        },
+        {
+          "resnum": 37,
+          "scheme": "mature_protein",
+          "role": "BETA Trp37(C3); alpha1-beta2 FLEXIBLE JOINT/hinge H-bond partner of alpha Asp94. UniProt 38.",
+          "citation": "Baldwin & Chothia 1979; JBC S0021-9258(18)95441-4"
+        },
+        {
+          "resnum": 97,
+          "scheme": "mature_protein",
+          "role": "BETA His97(FG4); alpha1-beta2 SWITCH residue ratcheting between alpha44/alpha41 (T) and alpha41/alpha38 (R) - geometric switch of quaternary transition. UniProt 98.",
+          "citation": "Baldwin & Chothia 1979; Biophys J S0006-3495(02)75665-8"
+        },
+        {
+          "resnum": 99,
+          "scheme": "mature_protein",
+          "role": "BETA Asp99(G1); alpha1-beta2 SWITCH H-bond acceptor from alpha Tyr42 (Hb Kempsey Asp99Asn locks R/high-affinity). UniProt 100.",
+          "citation": "Baldwin & Chothia 1979; JBC S0021-9258(18)95441-4"
+        },
+        {
+          "resnum": 40,
+          "scheme": "mature_protein",
+          "role": "BETA Arg40(C6); alpha1-beta2 interface contact in T->R reorganization. UniProt 41. MEDIUM confidence.",
+          "citation": "JBC alpha1beta2 mutagenesis S0021-9258(18)95441-4"
+        }
+      ],
+      "active_residues": [
+        {
+          "resnum": 87,
+          "scheme": "mature_protein",
+          "role": "ALPHA His87(F8) PROXIMAL histidine; Fe-N(epsilon) bond to heme b iron - orthosteric anchor whose Fe-His displacement triggers the allosteric signal. UniProt 88 (BINDING heme b Fe 'proximal').",
+          "source": "UniProt P69905 BINDING pos88"
+        },
+        {
+          "resnum": 58,
+          "scheme": "mature_protein",
+          "role": "ALPHA His58(E7) DISTAL histidine; O2-pocket, stabilizes bound O2. UniProt 59 (BINDING O2).",
+          "source": "UniProt P69905 BINDING pos59 (O2); Perutz globin stereochemistry"
+        },
+        {
+          "resnum": 92,
+          "scheme": "mature_protein",
+          "role": "BETA His92(F8) PROXIMAL histidine; Fe-N(epsilon) coordinate bond to heme iron. UniProt 93 (BINDING heme b Fe 'proximal').",
+          "source": "UniProt P68871 BINDING pos93"
+        },
+        {
+          "resnum": 63,
+          "scheme": "mature_protein",
+          "role": "BETA His63(E7) DISTAL histidine; O2-binding pocket, stabilizes dioxygen. UniProt 64 (BINDING heme b Fe 'distal'; ACT_SITE 'Oxygen binding').",
+          "source": "UniProt P68871 BINDING/ACT_SITE pos64"
+        }
+      ]
+    },
+    {
+      "name": "E. coli Aspartate Transcarbamoylase (ATCase) \u2014 catalytic chain (PYRB, P0A786) + regulatory chain (PYRI, P0A7F3) [MERGED 2-chain record]",
+      "uniprot_acc": "P0A786 (catalytic, PYRB_ECOLI); P0A7F3 (regulatory, PYRI_ECOLI)",
+      "organism": "Escherichia coli",
+      "pdb_id": "4F04 (R-state, UTP + PALA + Zn); 1D09 (R-state, PALA + Zn, no nucleotide)",
+      "chains": "4F04/1D09: catalytic = A,C (P0A786); regulatory = B,D (P0A7F3). Active site on catalytic A/C (+contribution from adjacent catalytic chain across C1-C2 interface). Nucleotide effector site on regulatory B/D allosteric domain.",
+      "uniprot_seq_len": "P0A786 catalytic = 311; P0A7F3 regulatory = 153",
+      "numbering_scheme": "CATALYTIC (P0A786): active_residues reported in UNIPROT numbering = PDB_auth + 1 (PDB auth = mature, Met removed). REGULATORY (P0A7F3): allosteric_residues in UniProt numbering = PDB_auth (offset 0). The +1 offset applies ONLY to the catalytic chain.",
+      "allosteric_confidence": "high",
+      "active_confidence": "high",
+      "allosteric_residues": [
+        {
+          "resnum": 10,
+          "scheme": "uniprot",
+          "role": "Regulatory (P0A7F3). Glu10 lines nucleotide effector pocket; base/ribose contacts (also UTP/second-site coordination).",
+          "citation": "Peterson, Cockrell & Kantrowitz 2012, Biochemistry 'A Second Allosteric Site in E. coli ATCase' (PMC3428212)"
+        },
+        {
+          "resnum": 11,
+          "scheme": "uniprot",
+          "role": "Regulatory. Ala11 \u2014 non-polar contact with nucleotide (base stacking/hydrophobic). MEDIUM individual confidence.",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 12,
+          "scheme": "uniprot",
+          "role": "Regulatory. Ile12 backbone contacts 4-keto/base position in canonical (A) allosteric site; CTP vs ATP discrimination. MEDIUM individual confidence.",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 17,
+          "scheme": "uniprot",
+          "role": "Regulatory. Val17 \u2014 non-polar contact with nucleotide base. MEDIUM individual confidence.",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 19,
+          "scheme": "uniprot",
+          "role": "Regulatory. Asp19 binds triphosphate/ribose of ATP and CTP; D19A perturbs heterotropic regulation (mutant 2QG9).",
+          "citation": "Peterson et al. 2012 (PMC3428212); D19A mutant 2QG9 (RCSB)"
+        },
+        {
+          "resnum": 20,
+          "scheme": "uniprot",
+          "role": "Regulatory. His20 direct contact to nucleotide triphosphate; H20A abolishes synergic UTP inhibition; in 4F04 nucleotide SITE record.",
+          "citation": "Peterson et al. 2012 (PMC3428212); PDB 4F04 SITE records"
+        },
+        {
+          "resnum": 41,
+          "scheme": "uniprot",
+          "role": "Regulatory. Arg41 lines nucleotide pocket / second (UTP) effector subsite.",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 48,
+          "scheme": "uniprot",
+          "role": "Regulatory. Leu48 \u2014 50's-loop region forming nucleotide effector subsite.",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 49,
+          "scheme": "uniprot",
+          "role": "Regulatory. Pro49 \u2014 50's-loop at nucleotide subsite; loop has largest conformational change on UTP binding.",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 50,
+          "scheme": "uniprot",
+          "role": "Regulatory. Ser50 \u2014 50's-loop contact; in 4F04 UTP SITE record (SER B 50).",
+          "citation": "PDB 4F04 SITE records; Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 51,
+          "scheme": "uniprot",
+          "role": "Regulatory. Gly51 \u2014 contact; in 4F04 UTP SITE record (GLY B 51).",
+          "citation": "PDB 4F04 SITE records; Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 52,
+          "scheme": "uniprot",
+          "role": "Regulatory. Glu52 \u2014 contact; in 4F04 UTP SITE record (GLU B 52). (r52 used for HCE-Gly probe studies.)",
+          "citation": "PDB 4F04 SITE records; Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 56,
+          "scheme": "uniprot",
+          "role": "Regulatory. Lys56 direct contact to triphosphate; K56A abolishes synergic UTP inhibition; in 4F04 SITE record.",
+          "citation": "PDB 4F04 SITE records; Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 58,
+          "scheme": "uniprot",
+          "role": "Regulatory. Leu58 \u2014 nucleotide pocket (triphosphate-proximal loop).",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 60,
+          "scheme": "uniprot",
+          "role": "Regulatory. Lys60 contacts triphosphate of CTP/ATP; in 4F04 SITE record; K60H abolishes homotropic+heterotropic effects and nucleotide binding.",
+          "citation": "PDB 4F04 SITE records; Corder & Wild/Kantrowitz (JBC S0021925818547852); Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 86,
+          "scheme": "uniprot",
+          "role": "Regulatory. Ile86 \u2014 non-polar contact with nucleotide base. MEDIUM individual confidence.",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 89,
+          "scheme": "uniprot",
+          "role": "Regulatory. Tyr89 contacts 4-keto/base position in canonical (A) site; CTP vs ATP discrimination.",
+          "citation": "Peterson et al. 2012 (PMC3428212)"
+        },
+        {
+          "resnum": 94,
+          "scheme": "uniprot",
+          "role": "Regulatory. Lys94 contacts triphosphate of CTP/ATP; long-implicated by x-ray/chem-mod/mutagenesis.",
+          "citation": "Kantrowitz mutagenesis (JBC S0021925818547852); Peterson et al. 2012 (PMC3428212)"
+        }
+      ],
+      "active_residues": [
+        {
+          "resnum": 53,
+          "scheme": "uniprot",
+          "role": "Catalytic (P0A786). Ser52 (lit/PDB) = UniProt 53. Carbamoyl-phosphate binding / active-site loop.",
+          "source": "Wang, Stieglitz, Kantrowitz 2009 R-state model (PMC2720131); Wikipedia ATCase active-site list"
+        },
+        {
+          "resnum": 54,
+          "scheme": "uniprot",
+          "role": "Catalytic. Thr53 (lit/PDB) = UniProt 54. Carbamoyl-phosphate binding loop.",
+          "source": "R-state model (PMC2720131)"
+        },
+        {
+          "resnum": 55,
+          "scheme": "uniprot",
+          "role": "Catalytic. Arg54 (lit/PDB) = UniProt 55. M-CSA catalytic: electrostatic stabilization of departing phosphate; most critical CP-binding side chain. UniProt BINDING 55 (carbamoyl phosphate).",
+          "source": "M-CSA entry 405 (1at1); UniProt P0A786 BINDING 55"
+        },
+        {
+          "resnum": 56,
+          "scheme": "uniprot",
+          "role": "Catalytic. Thr55 (lit/PDB) = UniProt 56. M-CSA catalytic: increases carbonyl-carbon electrophilicity; supplied across interface by adjacent catalytic chain. UniProt BINDING 56.",
+          "source": "M-CSA entry 405 (1at1); UniProt P0A786 BINDING 56; PMC2720131"
+        },
+        {
+          "resnum": 81,
+          "scheme": "uniprot",
+          "role": "Catalytic. Ser80 (lit/PDB) = UniProt 81. 80's-loop active-site residue; contributes across C1-C2 interface to adjacent active site.",
+          "source": "R-state model (PMC2720131)"
+        },
+        {
+          "resnum": 85,
+          "scheme": "uniprot",
+          "role": "Catalytic. Lys84 (lit/PDB) = UniProt 85. M-CSA catalytic: general acid/base proton shuttle, activates aspartate nucleophile; across C1-C2 interface. UniProt BINDING 85 (L-aspartate).",
+          "source": "M-CSA entry 405 (1at1); UniProt P0A786 BINDING 85; PMC2720131"
+        },
+        {
+          "resnum": 106,
+          "scheme": "uniprot",
+          "role": "Catalytic. Arg105 (lit/PDB) = UniProt 106. M-CSA catalytic: increases carbonyl electrophilicity; neutralizes aspartate alpha-carboxylate/contacts phosphate. UniProt BINDING 106.",
+          "source": "M-CSA entry 405 (1at1); UniProt P0A786 BINDING 106"
+        },
+        {
+          "resnum": 135,
+          "scheme": "uniprot",
+          "role": "Catalytic. His134 (lit/PDB) = UniProt 135. M-CSA catalytic: increases carbonyl-carbon electrophilicity. UniProt BINDING 135.",
+          "source": "M-CSA entry 405 (1at1); UniProt P0A786 BINDING 135"
+        },
+        {
+          "resnum": 138,
+          "scheme": "uniprot",
+          "role": "Catalytic. Gln137 (lit/PDB) = UniProt 138. Carbamoyl-phosphate binding. UniProt BINDING 138.",
+          "source": "UniProt P0A786 BINDING 138; PMC2720131"
+        },
+        {
+          "resnum": 168,
+          "scheme": "uniprot",
+          "role": "Catalytic. Arg167 (lit/PDB) = UniProt 168. Binds/neutralizes aspartate alpha-carboxylate. UniProt BINDING 168 (L-aspartate).",
+          "source": "UniProt P0A786 BINDING 168; PMC2720131"
+        },
+        {
+          "resnum": 230,
+          "scheme": "uniprot",
+          "role": "Catalytic. Arg229 (lit/PDB) = UniProt 230. Binds/neutralizes aspartate beta-carboxylate. UniProt BINDING 230 (L-aspartate).",
+          "source": "UniProt P0A786 BINDING 230; PMC2720131"
+        },
+        {
+          "resnum": 232,
+          "scheme": "uniprot",
+          "role": "Catalytic. Gln231 (lit/PDB; sometimes Glu231) = UniProt 232. Binds/neutralizes aspartate beta-carboxylate. NOT in UniProt BINDING but consistently reported in primary structural lit. UniProt P0A786 has Gln at 232.",
+          "source": "R-state model (PMC2720131); Wikipedia ATCase active-site list"
+        },
+        {
+          "resnum": 268,
+          "scheme": "uniprot",
+          "role": "Catalytic. Leu267 (lit/PDB) = UniProt 268. Active-site loop near carbamoyl phosphate. UniProt BINDING 268. (Pro266=UniProt 267 also reported nearby.)",
+          "source": "UniProt P0A786 BINDING 268; PMC2720131"
+        },
+        {
+          "resnum": 269,
+          "scheme": "uniprot",
+          "role": "Catalytic. = lit/PDB 268. Carbamoyl-phosphate binding. UniProt BINDING 269.",
+          "source": "UniProt P0A786 BINDING 269"
+        }
+      ]
+    },
+    {
+      "name": "Human glucokinase (Hexokinase-4, GCK)",
+      "uniprot_acc": "P35557",
+      "organism": "Homo sapiens",
+      "pdb_id": "1V4S",
+      "chains": "A (protein; activator MRK = ligand 'chain' D, glucose GLC = 'chain' B, Na = C; polypeptide is single-chain monomer)",
+      "uniprot_seq_len": 465,
+      "numbering_scheme": "uniprot (P35557, 465 aa, no maturation offset) == PDB auth, offset 0 for both 1V4S (auth 16-465) and 3FGU (auth 12-465)",
+      "allosteric_confidence": "high",
+      "active_confidence": "high",
+      "allosteric_residues": [
+        {
+          "resnum": 62,
+          "scheme": "uniprot",
+          "role": "GKA allosteric activator pocket; hydrophobic contact (beta1-beta2 loop), pocket 1",
+          "citation": "GK allosteric activation/inhibition mutational analysis PMC4005413; Kamata et al. 2004 Structure 12:429-438 (1V4S)"
+        },
+        {
+          "resnum": 63,
+          "scheme": "uniprot",
+          "role": "GKA pocket key polar anchor; two H-bonds from Arg63 backbone to activator; central allosteric-site residue",
+          "citation": "Kamata et al. 2004 Structure 12:429-438; PMC4005413"
+        },
+        {
+          "resnum": 210,
+          "scheme": "uniprot",
+          "role": "GKA pocket hydrophobic contact (alpha5 region), pocket 3",
+          "citation": "Kamata et al. 2004; PMC4005413"
+        },
+        {
+          "resnum": 211,
+          "scheme": "uniprot",
+          "role": "GKA pocket contact residue (adjacent to Met210)",
+          "citation": "PMC4005413 mutational analysis"
+        },
+        {
+          "resnum": 214,
+          "scheme": "uniprot",
+          "role": "GKA pocket hydrophobic contact (pocket 3); activator binds via hydrophobic interaction with Tyr214",
+          "citation": "Kamata et al. 2004; PMC4005413"
+        },
+        {
+          "resnum": 215,
+          "scheme": "uniprot",
+          "role": "GKA pocket hydrophobic contact (pocket 2)",
+          "citation": "PMC4005413; Kamata et al. 2004"
+        },
+        {
+          "resnum": 235,
+          "scheme": "uniprot",
+          "role": "GKA pocket hydrophobic contact (pocket 3)",
+          "citation": "PMC4005413 mutational analysis"
+        },
+        {
+          "resnum": 452,
+          "scheme": "uniprot",
+          "role": "GKA pocket hydrophobic contact (alpha13 / C-terminal helix region), pocket 1",
+          "citation": "Kamata et al. 2004; PMC4005413"
+        },
+        {
+          "resnum": 455,
+          "scheme": "uniprot",
+          "role": "GKA pocket hydrophobic contact (alpha13 / C-terminal helix); activator hydrophobic interaction with Val455",
+          "citation": "Kamata et al. 2004; PMC4005413"
+        }
+      ],
+      "active_residues": [
+        {
+          "resnum": 168,
+          "scheme": "uniprot",
+          "role": "glucose binding (small domain); UniProt BINDING 168-169",
+          "source": "UniProt P35557 (BINDING); Lys169 catalysis PLoS One 2009 (PMC2706991)"
+        },
+        {
+          "resnum": 169,
+          "scheme": "uniprot",
+          "role": "catalytic Lys; acid catalyst protonating gamma-phosphate; H-bond to glucose O5 and ATP phosphates",
+          "source": "M-CSA entry 592; PLoS One 2009 PMC2706991; UniProt BINDING"
+        },
+        {
+          "resnum": 204,
+          "scheme": "uniprot",
+          "role": "glucose binding (interconnecting region); H-bond to glucose O4 via Nd1",
+          "source": "UniProt P35557 (BINDING 204-205); Kamata et al. 2004"
+        },
+        {
+          "resnum": 205,
+          "scheme": "uniprot",
+          "role": "catalytic Asp; general base activating glucose O6 for nucleophilic attack; most catalytically important; metal ligand",
+          "source": "M-CSA entry 592; UniProt BINDING; Kamata et al. 2004"
+        },
+        {
+          "resnum": 256,
+          "scheme": "uniprot",
+          "role": "glucose binding (large domain); H-bonds to glucose O3 via Oe1/Oe2",
+          "source": "UniProt P35557 (BINDING); Kamata et al. 2004"
+        },
+        {
+          "resnum": 290,
+          "scheme": "uniprot",
+          "role": "glucose binding (large domain); H-bond to glucose O1 via Oe1",
+          "source": "UniProt P35557 (BINDING); Kamata et al. 2004"
+        },
+        {
+          "resnum": 151,
+          "scheme": "uniprot",
+          "role": "glucose/substrate binding (UniProt BINDING 151-152, small domain hexose contact)",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 152,
+          "scheme": "uniprot",
+          "role": "glucose/substrate binding (UniProt BINDING 151-152)",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 231,
+          "scheme": "uniprot",
+          "role": "substrate/hexose binding (UniProt BINDING)",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 228,
+          "scheme": "uniprot",
+          "role": "ATP binding (single-residue UniProt BINDING)",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 78,
+          "scheme": "uniprot",
+          "role": "ATP binding loop (UniProt BINDING 78-83); region start",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 83,
+          "scheme": "uniprot",
+          "role": "ATP binding loop (UniProt BINDING 78-83); region end",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 295,
+          "scheme": "uniprot",
+          "role": "ATP binding (UniProt BINDING 295-296)",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 296,
+          "scheme": "uniprot",
+          "role": "ATP binding (UniProt BINDING 295-296)",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 332,
+          "scheme": "uniprot",
+          "role": "ATP binding (UniProt BINDING 332-336); region start",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 336,
+          "scheme": "uniprot",
+          "role": "ATP binding (UniProt BINDING 332-336); region end",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 411,
+          "scheme": "uniprot",
+          "role": "ATP binding (UniProt BINDING 411-415); region start",
+          "source": "UniProt P35557 (BINDING)"
+        },
+        {
+          "resnum": 415,
+          "scheme": "uniprot",
+          "role": "ATP binding (UniProt BINDING 411-415); region end",
+          "source": "UniProt P35557 (BINDING)"
+        }
+      ]
+    },
+    {
+      "name": "E. coli DnaK (Hsp70 chaperone)",
+      "uniprot_acc": "P0A6Y8",
+      "organism": "Escherichia coli",
+      "pdb_id": "2KHO",
+      "chains": "2KHO: chain A (full-length 1-605, NMR/refined, ADP + NRLLLTG peptide). Alt: 4B9Q chains A-D (ATP-bound open, carries crystallization mutations incl T199A)",
+      "uniprot_seq_len": 638,
+      "numbering_scheme": "uniprot (P0A6Y8, 638, Met1) == 'E. coli DnaK numbering' used in primary lit, offset 0 (verified by indexing FASTA). 2KHO auth == UniProt. Bovine Hsc70 numbering in the mechanism literature is offset.",
+      "allosteric_confidence": "medium",
+      "active_confidence": "high",
+      "allosteric_residues": [
+        {
+          "resnum": 389,
+          "scheme": "uniprot",
+          "role": "Interdomain linker (389-VLLL-392); core physical bridge connecting NBD and SBD. V389 hydrophobic contact with NBD, conserved coupling element docking into NBD to stimulate ATPase upon docking. SCA interdomain sector.",
+          "citation": "Smock, Rivoire, Russ, Ranganathan, Mol Syst Biol 2010 6:414 (doi:10.1038/msb.2010.65); Zhuravleva/Gierasch; Swain/Gierasch; PMC5737734"
+        },
+        {
+          "resnum": 390,
+          "scheme": "uniprot",
+          "role": "Interdomain linker (L390); surface-facing, mediates DnaJ/Hsp40 interaction; part of 389-VLLL-392 motif.",
+          "citation": "Smock et al. Mol Syst Biol 2010; PMC5737734"
+        },
+        {
+          "resnum": 391,
+          "scheme": "uniprot",
+          "role": "Interdomain linker (L391); hydrophobic contact with NBD, allosteric coupling residue of 389-VLLL-392.",
+          "citation": "Smock et al. Mol Syst Biol 2010; PMC5737734"
+        },
+        {
+          "resnum": 392,
+          "scheme": "uniprot",
+          "role": "Interdomain linker (L392); C-terminal end of 389-VLLL-392 feeding into SBD beta-subdomain; NBD-SBD coupling element.",
+          "citation": "Smock et al. Mol Syst Biol 2010; PMC5737734"
+        },
+        {
+          "resnum": 326,
+          "scheme": "uniprot",
+          "role": "SBD-side interdomain sector residue at NBD-SBD interface; EXPERIMENTALLY TESTED: D326V fails dnaK-null complementation at 43C, defective ATP-induced docking, elevated basal ATPase w/ reduced peptide stimulation. HIGH confidence.",
+          "citation": "Smock, Rivoire, Russ, Ranganathan, Mol Syst Biol 2010 6:414"
+        },
+        {
+          "resnum": 415,
+          "scheme": "uniprot",
+          "role": "SBD-side interdomain sector residue; EXPERIMENTALLY TESTED: N415G fails dnaK-null complementation under heat shock, defective ATP-induced docking, reduced peptide stimulation. HIGH confidence.",
+          "citation": "Smock, Rivoire, Russ, Ranganathan, Mol Syst Biol 2010 6:414"
+        },
+        {
+          "resnum": 414,
+          "scheme": "uniprot",
+          "role": "SBD sector residue centered in interdomain surface patch making multiple NBD-SBD contacts; key coupling node.",
+          "citation": "Smock, Rivoire, Russ, Ranganathan, Mol Syst Biol 2010 6:414"
+        },
+        {
+          "resnum": 152,
+          "scheme": "uniprot",
+          "role": "NBD sector residue (Q152); epistatic coupling partner linking nucleotide site toward interface (epistasis w/ F216/I462). LOWER confidence (figure/text extraction).",
+          "citation": "Smock et al. Mol Syst Biol 2010 (sector epistasis)"
+        },
+        {
+          "resnum": 216,
+          "scheme": "uniprot",
+          "role": "NBD sector residue (F216); epistatic interaction coupling toward SBD I462. LOWER confidence.",
+          "citation": "Smock et al. Mol Syst Biol 2010"
+        },
+        {
+          "resnum": 462,
+          "scheme": "uniprot",
+          "role": "SBD sector residue (I462); interdomain-contact/epistatic partner of NBD F216. LOWER confidence.",
+          "citation": "Smock et al. Mol Syst Biol 2010"
+        },
+        {
+          "resnum": 145,
+          "scheme": "uniprot",
+          "role": "NBD sector residue (Y145) on/near nucleotide cleft surface; reaches ATP site. LOWER confidence (extraction).",
+          "citation": "Smock et al. Mol Syst Biol 2010"
+        },
+        {
+          "resnum": 148,
+          "scheme": "uniprot",
+          "role": "NBD sector residue (D148), nucleotide-cleft-surface. LOWER confidence (extraction).",
+          "citation": "Smock et al. Mol Syst Biol 2010"
+        },
+        {
+          "resnum": 155,
+          "scheme": "uniprot",
+          "role": "NBD sector residue (K155), nucleotide-cleft-surface. LOWER confidence (extraction).",
+          "citation": "Smock et al. Mol Syst Biol 2010"
+        },
+        {
+          "resnum": 217,
+          "scheme": "uniprot",
+          "role": "NBD sector residue (E217), interface/cleft-surface. LOWER confidence (extraction).",
+          "citation": "Smock et al. Mol Syst Biol 2010"
+        },
+        {
+          "resnum": 218,
+          "scheme": "uniprot",
+          "role": "NBD sector residue (V218), interface/cleft-surface. LOWER confidence (extraction).",
+          "citation": "Smock et al. Mol Syst Biol 2010"
+        }
+      ],
+      "active_residues": [
+        {
+          "resnum": 8,
+          "scheme": "uniprot",
+          "role": "Phosphate-binding loop Asp8 in GIDLGTTNS motif (6-13); Mg2+/phosphate-coordinating acidic residue of NBD pocket. (= bovine Hsc70 Asp10.)",
+          "source": "UniProt P0A6Y8 sequence motif; bovine Hsc70 mechanism (Flaherty/McKay; O'Brien & McKay)"
+        },
+        {
+          "resnum": 11,
+          "scheme": "uniprot",
+          "role": "Thr11 in GIDLGTTNS P-loop; H-bonds nucleotide/Mg coordination shell (E. coli equiv of Hsc70 Thr13).",
+          "source": "UniProt motif + Hsc70 T13 lit (O'Brien, Flaherty, McKay)"
+        },
+        {
+          "resnum": 70,
+          "scheme": "uniprot",
+          "role": "Catalytic Lys70: essential for ATP hydrolysis, positions/activates attacking water (arginine-finger-like); K70A ATPase-defective. (= Hsc70 Lys71.)",
+          "source": "Mayer & Bukau / Barthel et al. J Bacteriol PMC95437; reviews PMC3623542"
+        },
+        {
+          "resnum": 171,
+          "scheme": "uniprot",
+          "role": "Catalytic Glu171: coordinates/orients attacking water and monovalent cation, proton acceptor. (= Hsc70 Glu175.)",
+          "source": "Hsp70 mechanism reviews (PMC3623542); Kityk et al. ATP-open structure"
+        },
+        {
+          "resnum": 194,
+          "scheme": "uniprot",
+          "role": "Asp194: NBD acidic residue coordinating catalytic-metal/cation water cluster near gamma-phosphate (YDLGGGT region 193-199).",
+          "source": "Hsp70 mechanism reviews (PMC3623542); homologous to Hsc70 catalytic Asp"
+        },
+        {
+          "resnum": 199,
+          "scheme": "uniprot",
+          "role": "Thr199: nucleotide-pocket Thr guiding attacking water to gamma-phosphate; critical (T199A reduces ATPase >=10-fold). Also UniProt phosphothreonine. KEY catalytic residue.",
+          "source": "UniProt P0A6Y8 (MOD_RES phospho-Thr199); Barthel et al. J Bacteriol PMC95437; reviews PMC3623542"
+        },
+        {
+          "resnum": 201,
+          "scheme": "uniprot",
+          "role": "Asp201 (DFD/DIS region after catalytic loop); NBD acidic residue near gamma-phosphate/cation site.",
+          "source": "Hsp70 NBD structural lit; Smock 2010 lists D201 as nucleotide-site sector position"
+        },
+        {
+          "resnum": 404,
+          "scheme": "uniprot",
+          "role": "SBD substrate-binding cleft: Met404, part of hydrophobic arch over bound peptide.",
+          "source": "Zhu et al. Science 1996 (1DKZ NRLLLTG complex); Mayer et al. hydrophobic arch (PMID 11090270)"
+        },
+        {
+          "resnum": 426,
+          "scheme": "uniprot",
+          "role": "SBD cleft: Phe426 lining central hydrophobic pocket accepting substrate '0' side chain.",
+          "source": "Zhu et al. Science 1996 (1DKZ); SBD specificity studies"
+        },
+        {
+          "resnum": 429,
+          "scheme": "uniprot",
+          "role": "SBD cleft: Ala429, part of hydrophobic arch (pairs with Met404) closing over substrate.",
+          "source": "Mayer et al. hydrophobic arch (PMID 11090270); 1DKZ"
+        },
+        {
+          "resnum": 433,
+          "scheme": "uniprot",
+          "role": "SBD cleft: Gln433, contacts bound substrate peptide backbone.",
+          "source": "Zhu et al. Science 1996 (1DKZ)"
+        },
+        {
+          "resnum": 436,
+          "scheme": "uniprot",
+          "role": "SBD cleft: Val436 forms central hydrophobic pocket for key substrate side chain ('0').",
+          "source": "Zhu et al. Science 1996 (1DKZ); SBD pocket studies"
+        },
+        {
+          "resnum": 438,
+          "scheme": "uniprot",
+          "role": "SBD cleft: Ile438 in direct contact with substrate residue at central '0' site.",
+          "source": "Zhu et al. Science 1996 (1DKZ); SBD specificity lit"
+        }
+      ]
+    },
+    {
+      "name": "Human PDK1 (PDPK1) \u2014 3-phosphoinositide-dependent protein kinase 1, kinase domain",
+      "uniprot_acc": "O15530",
+      "organism": "Homo sapiens",
+      "pdb_id": "3HRF",
+      "chains": "A (kinase domain; ligands ATP, allosteric PIF-pocket activator 'P47', phospho-Ser241 in activation loop)",
+      "uniprot_seq_len": 556,
+      "numbering_scheme": "uniprot (O15530 canonical isoform 1, 556 aa, Met1, kinase domain 82-342) == primary-lit numbering. HRD Asp205 and DFG Asp223 match the UniProt sequence; 3HRF author numbering was not cross-checked against SIFTS.",
+      "allosteric_confidence": "high",
+      "active_confidence": "high",
+      "allosteric_residues": [
+        {
+          "resnum": 115,
+          "scheme": "uniprot",
+          "role": "PIF-pocket hydrophobic groove (alphaB-helix); lines ~5A docking cavity; positions HM/ligand",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174); UniProt O15530 REGION 113-157"
+        },
+        {
+          "resnum": 118,
+          "scheme": "uniprot",
+          "role": "PIF-pocket hydrophobic groove (alphaB-helix)",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174)"
+        },
+        {
+          "resnum": 119,
+          "scheme": "uniprot",
+          "role": "PIF-pocket hydrophobic groove (alphaB-helix); allosteric ligand positioning",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174)"
+        },
+        {
+          "resnum": 124,
+          "scheme": "uniprot",
+          "role": "PIF-pocket hydrophobic groove (alphaC-helix); ligand positioning",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174)"
+        },
+        {
+          "resnum": 127,
+          "scheme": "uniprot",
+          "role": "PIF-pocket hydrophobic groove (alphaC-helix)",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174)"
+        },
+        {
+          "resnum": 128,
+          "scheme": "uniprot",
+          "role": "PIF-pocket / phosphate-groove vicinity (alphaC-helix, Thr128)",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174); tandfonline 2018 review 10.1080/14756366.2018.1553167"
+        },
+        {
+          "resnum": 155,
+          "scheme": "uniprot",
+          "role": "PIF-pocket hydrophobic groove (beta-strand 5, Leu155)",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174)"
+        },
+        {
+          "resnum": 157,
+          "scheme": "uniprot",
+          "role": "PIF-pocket hydrophobic groove (beta-strand, Phe157)",
+          "citation": "tandfonline 2018 review 10.1080/14756366.2018.1553167"
+        },
+        {
+          "resnum": 76,
+          "scheme": "uniprot",
+          "role": "Phosphate-binding groove of PIF-pocket (Lys76); coordinates phospho-HM phosphate (sulfate in apo crystal)",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174); Frodin et al. 2002 EMBO J (PMC129083)"
+        },
+        {
+          "resnum": 131,
+          "scheme": "uniprot",
+          "role": "Phosphate-binding groove (Arg131); H-bond to ligand reported to INITIATE allosteric signalling; R131A abolishes phospho-HM binding",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174); Frodin et al. 2002 EMBO J (PMC129083)"
+        },
+        {
+          "resnum": 148,
+          "scheme": "uniprot",
+          "role": "Phosphate-binding groove (Thr148); coordinates phospho-HM phosphate",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174)"
+        },
+        {
+          "resnum": 150,
+          "scheme": "uniprot",
+          "role": "Phosphate-binding groove (Gln150); most conserved phosphate-pocket residue across AGC kinases; Q150A abolishes phospho-HM binding",
+          "citation": "Biondi et al. 2002 EMBO J (PMC126174); Frodin et al. 2002 EMBO J (PMC129083)"
+        }
+      ],
+      "active_residues": [
+        {
+          "resnum": 111,
+          "scheme": "uniprot",
+          "role": "Catalytic/beta3 Lys (VAIK); salt-bridge to ATP alpha/beta-phosphates; coordinated by alphaC-Glu130. UniProt BINDING 111 = ATP",
+          "source": "UniProt O15530 BINDING; PDK1 catalytic lit (frontiersin 2026 review; ScienceDirect ATP-pocket)"
+        },
+        {
+          "resnum": 130,
+          "scheme": "uniprot",
+          "role": "alphaC-helix conserved Glu; Lys111-Glu130 ion pair required for active conformation",
+          "source": "PDK1 catalytic lit (frontiersin 2026; ScienceDirect ATP-pocket)"
+        },
+        {
+          "resnum": 205,
+          "scheme": "uniprot",
+          "role": "Catalytic aspartate / proton acceptor (HRD motif His203-Arg204-Asp205); UniProt ACT_SITE",
+          "source": "UniProt O15530 ACT_SITE 205 (Proton acceptor); M-CSA-consistent kinase HRD assignment"
+        },
+        {
+          "resnum": 223,
+          "scheme": "uniprot",
+          "role": "DFG-motif aspartate (Asp223); chelates catalytic Mg2+",
+          "source": "PDK1 catalytic lit (ScienceDirect ATP-pocket; frontiersin 2026 review)"
+        }
+      ]
+    }
+  ]
+}

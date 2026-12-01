@@ -1,0 +1,25 @@
+slug,uniprot_accession,name,length,biological_class
+ood_ca2,P00918,Carbonic anhydrase 2,260,enzyme
+ood_lyz,P00698,Lysozyme C (chicken),147,enzyme
+ood_tryp,P00760,Cationic trypsin (bovine),246,enzyme
+ood_gapdh,P04406,GAPDH,335,enzyme
+ood_pgk1,P00558,Phosphoglycerate kinase 1,417,enzyme
+ood_cdk2,P24941,Cyclin-dependent kinase 2,298,kinase
+ood_pka,P17612,PKA catalytic subunit alpha,351,kinase
+ood_abl1,P00519,Tyrosine-protein kinase ABL1,252,kinase
+ood_akt1,P31749,RAC-alpha S/T kinase (AKT1),480,kinase
+ood_cdk1,P06493,Cyclin-dependent kinase 1,297,kinase
+ood_glut1,P11166,Glucose transporter 1 (SLC2A1),492,transporter
+ood_aqp1,P29972,Aquaporin-1,269,transporter
+ood_romk,P48048,Inward-rectifier K+ channel (ROMK),391,transporter
+ood_esr1,P03372,Estrogen receptor alpha,595,transcription
+ood_ar,P10275,Androgen receptor,920,transcription
+ood_tbp,P20226,TATA-box binding protein,339,transcription
+ood_jun,P05412,Transcription factor Jun,331,transcription
+ood_groel,P0A6F5,GroEL (60 kDa chaperonin),548,chaperone
+ood_hsp60,P10809,60 kDa heat shock protein (HSPD1),573,chaperone
+ood_hsc70,P11142,Heat shock cognate 71 kDa (HSPA8),646,chaperone
+ood_hsp90,P07900,HSP90-alpha (HSP90AA1),732,chaperone
+ood_neur,P03468,Influenza neuraminidase (N2),454,viral
+ood_hivrt,P04585,HIV-1 reverse transcriptase,560,viral
+ood_polio3c,P03311,Foot-and-mouth disease virus 3C protease,213,viral

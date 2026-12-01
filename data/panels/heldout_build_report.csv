@@ -1,0 +1,27 @@
+slug,accession,name,class,status,reason,full_len,fold_start,fold_end,fold_len,n_sites_in_window
+ood_ca2,P00918,Carbonic anhydrase 2,enzyme,kept,full,260,1,260,260,9
+ood_lyz,P00698,Lysozyme C (chicken),enzyme,kept,full,147,1,147,147,3
+ood_tryp,P00760,Cationic trypsin (bovine),enzyme,kept,full,246,1,246,246,10
+ood_gapdh,P04406,GAPDH,enzyme,kept,full,335,1,335,335,11
+ood_pgk1,P00558,Phosphoglycerate kinase 1,enzyme,kept,full,417,1,417,417,40
+ood_ppia,P62937,Peptidyl-prolyl isomerase A (CypA),enzyme,dropped,no_functional_site_annotations,165,,,,
+ood_cdk2,P24941,Cyclin-dependent kinase 2,kinase,kept,full,298,1,298,298,12
+ood_pka,P17612,PKA catalytic subunit alpha,kinase,kept,full,351,1,351,351,5
+ood_abl1,P00519,Tyrosine-protein kinase ABL1,kinase,kept,trim[Domain:Protein kinase],1130,242,493,252,4
+ood_akt1,P31749,RAC-alpha S/T kinase (AKT1),kinase,kept,full,480,1,480,480,8
+ood_cdk1,P06493,Cyclin-dependent kinase 1,kinase,kept,full,297,1,297,297,3
+ood_glut1,P11166,Glucose transporter 1 (SLC2A1),transporter,kept,full,492,1,492,492,9
+ood_aqp1,P29972,Aquaporin-1,transporter,kept,full,269,1,269,269,1
+ood_romk,P48048,Inward-rectifier K+ channel (ROMK),transporter,kept,full,391,1,391,391,2
+ood_esr1,P03372,Estrogen receptor alpha,transcription,kept,full,595,1,595,595,4
+ood_ar,P10275,Androgen receptor,transcription,kept,full,920,1,920,920,6
+ood_tbp,P20226,TATA-box binding protein,transcription,kept,full,339,1,339,339,5
+ood_fos,P01100,Proto-oncogene c-Fos,transcription,dropped,no_functional_site_annotations,380,,,,
+ood_jun,P05412,Transcription factor Jun,transcription,kept,full,331,1,331,331,1
+ood_groel,P0A6F5,GroEL (60 kDa chaperonin),chaperone,kept,full,548,1,548,548,6
+ood_hsp60,P10809,60 kDa heat shock protein (HSPD1),chaperone,kept,full,573,1,573,573,4
+ood_hsc70,P11142,Heat shock cognate 71 kDa (HSPA8),chaperone,kept,full,646,1,646,646,12
+ood_hsp90,P07900,HSP90-alpha (HSP90AA1),chaperone,kept,full,732,1,732,732,5
+ood_neur,P03468,Influenza neuraminidase (N2),viral,kept,full,454,1,454,454,11
+ood_hivrt,P04585,HIV-1 reverse transcriptase,viral,kept,trim[Chain:Reverse transcriptase/ribonuclease H],1435,588,1147,560,12
+ood_polio3c,P03311,Poliovirus 3C protease,viral,kept,trim[Chain:Protease 3C],2327,1645,1857,213,5

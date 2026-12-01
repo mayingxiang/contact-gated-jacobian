@@ -1,0 +1,20 @@
+# OpenFold3 0.3.1 runner configuration used for all structure predictions.
+# OpenFold3 0.3.1 does not read use_msa_server from this file: every run retrieved
+# alignments from the ColabFold MMseqs2 server (see `cgj model openfold3-msa-check`).
+experiment_settings:
+  use_msa_server: false
+
+model_update:
+  presets:
+    - "predict"
+    - "pae_enabled"
+    - "low_mem"
+  custom:
+    settings:
+      memory:
+        eval:
+          use_cueq_triangle_kernels: true
+          use_deepspeed_evo_attention: false
+
+output_writer_settings:
+  write_latent_outputs: true  # required for the pair-representation comparator

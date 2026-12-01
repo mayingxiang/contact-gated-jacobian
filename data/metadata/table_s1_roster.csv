@@ -1,0 +1,105 @@
+panel,identifier,accession,class,organism,length,dataset
+Hyperparameter-selection set,a0a192b1t2_9hiv1_haddox_2018,A0A192B1T2,viral,,852,A0A192B1T2_9HIV1_Haddox_2018
+Hyperparameter-selection set,a0a2z5u3z0_9infa_doud_2016,A0A2Z5U3Z0,viral,Influenza A virus,565,A0A2Z5U3Z0_9INFA_Doud_2016
+Hyperparameter-selection set,a0a2z5u3z0_9infa_wu_2014,A0A2Z5U3Z0,viral,Influenza A virus,565,A0A2Z5U3Z0_9INFA_Wu_2014
+Hyperparameter-selection set,a4_human_seuma_2022,P05067,kinase and signaling,Homo sapiens,770,A4_HUMAN_Seuma_2022
+Hyperparameter-selection set,a4d664_9infa_soh_2019,A4D664,viral,Influenza A virus,759,A4D664_9INFA_Soh_2019
+Hyperparameter-selection set,ace2_human_chan_2020,Q9BYF1,enzyme,Homo sapiens,805,ACE2_HUMAN_Chan_2020
+Hyperparameter-selection set,adrb2_human_jones_2020,P07550,kinase and signaling,Homo sapiens,413,ADRB2_HUMAN_Jones_2020
+Hyperparameter-selection set,aicda_human_gajula_2014_3cycles,Q9GZX7,transcription and DNA-binding,Homo sapiens,198,AICDA_HUMAN_Gajula_2014_3cycles
+Hyperparameter-selection set,amie_pseae_wrenbeck_2017,P11436,enzyme,Pseudomonas aeruginosa,346,AMIE_PSEAE_Wrenbeck_2017
+Hyperparameter-selection set,blat_ecolx_deng_2012,P62593,enzyme,Escherichia coli,286,BLAT_ECOLX_Deng_2012
+Hyperparameter-selection set,blat_ecolx_firnberg_2014,P62593,enzyme,Escherichia coli,286,BLAT_ECOLX_Firnberg_2014
+Hyperparameter-selection set,blat_ecolx_jacquier_2013,P62593,enzyme,Escherichia coli,286,BLAT_ECOLX_Jacquier_2013
+Hyperparameter-selection set,blat_ecolx_stiffler_2015,P62593,enzyme,Escherichia coli,286,BLAT_ECOLX_Stiffler_2015
+Hyperparameter-selection set,calm1_human_weile_2017,P0DP23,kinase and signaling,Homo sapiens,149,CALM1_HUMAN_Weile_2017
+Hyperparameter-selection set,cas9_strp1_spencer_2017_positive,Q99ZW2,enzyme,Streptococcus pyogenes serotype M1,1368,CAS9_STRP1_Spencer_2017_positive
+Hyperparameter-selection set,catr_chlre_tsuboyama_2023_2ami,P05434,unclassified,Chlamydomonas reinhardtii,72,CATR_CHLRE_Tsuboyama_2023_2AMI
+Hyperparameter-selection set,cbs_human_sun_2020,P35520,enzyme,Homo sapiens,551,CBS_HUMAN_Sun_2020
+Hyperparameter-selection set,cp2c9_human_amorosi_2021_abundance,P11712,enzyme,Homo sapiens,490,CP2C9_HUMAN_Amorosi_2021_abundance
+Hyperparameter-selection set,cp2c9_human_amorosi_2021_activity,P11712,enzyme,Homo sapiens,490,CP2C9_HUMAN_Amorosi_2021_activity
+Hyperparameter-selection set,erbb2_human_elazar_2016,P04626,kinase and signaling,Homo sapiens,1255,ERBB2_HUMAN_Elazar_2016
+Hyperparameter-selection set,esta_bacsu_nutschel_2020,P37957,enzyme,Bacillus subtilis,212,ESTA_BACSU_Nutschel_2020
+Hyperparameter-selection set,gal4_yeast_kitzman_2015,P04386,transcription and DNA-binding,Saccharomyces cerevisiae,881,GAL4_YEAST_Kitzman_2015
+Hyperparameter-selection set,his7_yeast_pokusaeva_2019,P06633,enzyme,Saccharomyces cerevisiae,220,HIS7_YEAST_Pokusaeva_2019
+Hyperparameter-selection set,hmdh_human_jiang_2019,P04035,enzyme,Homo sapiens,888,HMDH_HUMAN_Jiang_2019
+Hyperparameter-selection set,hsp82_yeast_cote_hammarlof_2020_growth_h2o2,P02829,chaperone and proteostasis,Saccharomyces cerevisiae,709,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2
+Hyperparameter-selection set,hsp82_yeast_flynn_2019,P02829,chaperone and proteostasis,Saccharomyces cerevisiae,709,HSP82_YEAST_Flynn_2019
+Hyperparameter-selection set,hsp82_yeast_mishra_2016,P02829,chaperone and proteostasis,Saccharomyces cerevisiae,709,HSP82_YEAST_Mishra_2016
+Hyperparameter-selection set,hxk4_human_gersing_2022_activity,P35557,enzyme,Homo sapiens,465,HXK4_HUMAN_Gersing_2022_activity
+Hyperparameter-selection set,hxk4_human_gersing_2023_abundance,P35557,enzyme,Homo sapiens,465,HXK4_HUMAN_Gersing_2023_abundance
+Hyperparameter-selection set,kcnj2_mouse_coyote_maestas_2022_function,P35561,transporter and channel,Mus musculus,428,KCNJ2_MOUSE_Coyote-Maestas_2022_function
+Hyperparameter-selection set,kcnj2_mouse_coyote_maestas_2022_surface,P35561,transporter and channel,Mus musculus,428,KCNJ2_MOUSE_Coyote-Maestas_2022_surface
+Hyperparameter-selection set,kka2_klepn_melnikov_2014,P00552,enzyme,Klebsiella pneumoniae,264,KKA2_KLEPN_Melnikov_2014
+Hyperparameter-selection set,lyam1_human_elazar_2016,P14151,transporter and channel,Homo sapiens,372,LYAM1_HUMAN_Elazar_2016
+Hyperparameter-selection set,met_human_estevam_2023,P08581,kinase and signaling,Homo sapiens,287,MET_HUMAN_Estevam_2023
+Hyperparameter-selection set,mk01_human_brenan_2016,P28482,kinase and signaling,Homo sapiens,360,MK01_HUMAN_Brenan_2016
+Hyperparameter-selection set,msh2_human_jia_2020,P43246,kinase and signaling,Homo sapiens,934,MSH2_HUMAN_Jia_2020
+Hyperparameter-selection set,mthr_human_weile_2021,P42898,enzyme,Homo sapiens,656,MTHR_HUMAN_Weile_2021
+Hyperparameter-selection set,npc1_human_erwood_2022_hek293t,O15118,transporter and channel,Homo sapiens,1278,NPC1_HUMAN_Erwood_2022_HEK293T
+Hyperparameter-selection set,npc1_human_erwood_2022_rpe1,O15118,transporter and channel,Homo sapiens,1278,NPC1_HUMAN_Erwood_2022_RPE1
+Hyperparameter-selection set,nram_i33a0_jiang_2016,P03470,enzyme,Influenza A virus,453,NRAM_I33A0_Jiang_2016
+Hyperparameter-selection set,nud15_human_suiter_2020,Q9NV35,enzyme,Homo sapiens,164,NUD15_HUMAN_Suiter_2020
+Hyperparameter-selection set,opsd_human_wan_2019,P08100,kinase and signaling,Homo sapiens,348,OPSD_HUMAN_Wan_2019
+Hyperparameter-selection set,otc_human_lo_2023,P00480,enzyme,Homo sapiens,354,OTC_HUMAN_Lo_2023
+Hyperparameter-selection set,oxda_rhoto_vanella_2023_activity,P80324,enzyme,Rhodotorula toruloides,364,OXDA_RHOTO_Vanella_2023_activity
+Hyperparameter-selection set,oxda_rhoto_vanella_2023_expression,P80324,enzyme,Rhodotorula toruloides,364,OXDA_RHOTO_Vanella_2023_expression
+Hyperparameter-selection set,p53_human_kotler_2018,P04637,transcription and DNA-binding,Homo sapiens,393,P53_HUMAN_Kotler_2018
+Hyperparameter-selection set,polg_hcvjf_qi_2014,Q99IB8,viral,Hepatitis C virus genotype 2a (isolate JFH-1),3033,POLG_HCVJF_Qi_2014
+Hyperparameter-selection set,pparg_human_majithia_2016,P37231,kinase and signaling,Homo sapiens,505,PPARG_HUMAN_Majithia_2016
+Hyperparameter-selection set,ppm1d_human_miller_2022,O15297,enzyme,Homo sapiens,605,PPM1D_HUMAN_Miller_2022
+Hyperparameter-selection set,prkn_human_clausen_2023,O60260,chaperone and proteostasis,Homo sapiens,465,PRKN_HUMAN_Clausen_2023
+Hyperparameter-selection set,r1ab_sars2_flynn_2022,P0DTD1,viral,Severe acute respiratory syndrome coronavirus 2,306,R1AB_SARS2_Flynn_2022
+Hyperparameter-selection set,raf1_human_zinkus_boltz_2019,P04049,kinase and signaling,Homo sapiens,648,RAF1_HUMAN_Zinkus-Boltz_2019
+Hyperparameter-selection set,rash_human_bandaru_2017,P01112,enzyme,Homo sapiens,189,RASH_HUMAN_Bandaru_2017
+Hyperparameter-selection set,rpc1_bp434_tsuboyama_2023_1r69,P16117,viral,Enterobacteria phage 434,61,RPC1_BP434_Tsuboyama_2023_1R69
+Hyperparameter-selection set,rpc1_lambd_li_2019_high_expression,P03034,viral,Escherichia phage lambda,237,RPC1_LAMBD_Li_2019_high-expression
+Hyperparameter-selection set,rpc1_lambd_li_2019_low_expression,P03034,viral,Escherichia phage lambda,237,RPC1_LAMBD_Li_2019_low-expression
+Hyperparameter-selection set,sc6a4_human_young_2021,P31645,transporter and channel,Homo sapiens,630,SC6A4_HUMAN_Young_2021
+Hyperparameter-selection set,sda_bacsu_tsuboyama_2023_1pv0,Q7WY62,kinase and signaling,Bacillus subtilis,44,SDA_BACSU_Tsuboyama_2023_1PV0
+Hyperparameter-selection set,serc_human_xie_2023,Q9Y617,enzyme,Homo sapiens,370,SERC_HUMAN_Xie_2023
+Hyperparameter-selection set,sox30_human_tsuboyama_2023_7jjk,O94993,transcription and DNA-binding,Homo sapiens,57,SOX30_HUMAN_Tsuboyama_2023_7JJK
+Hyperparameter-selection set,spike_sars2_starr_2020_binding,P0DTC2,viral,Severe acute respiratory syndrome coronavirus 2,1273,SPIKE_SARS2_Starr_2020_binding
+Hyperparameter-selection set,spike_sars2_starr_2020_expression,P0DTC2,viral,Severe acute respiratory syndrome coronavirus 2,1273,SPIKE_SARS2_Starr_2020_expression
+Hyperparameter-selection set,src_human_ahler_2019,P12931,kinase and signaling,Homo sapiens,536,SRC_HUMAN_Ahler_2019
+Hyperparameter-selection set,src_human_chakraborty_2023_binding_das_25um,P12931,kinase and signaling,Homo sapiens,536,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM
+Hyperparameter-selection set,src_human_nguyen_2022,P12931,kinase and signaling,Homo sapiens,536,SRC_HUMAN_Nguyen_2022
+Hyperparameter-selection set,sumo1_human_weile_2017,P63165,chaperone and proteostasis,Homo sapiens,101,SUMO1_HUMAN_Weile_2017
+Hyperparameter-selection set,tpmt_human_matreyek_2018,P51580,enzyme,Homo sapiens,245,TPMT_HUMAN_Matreyek_2018
+Hyperparameter-selection set,ubc9_human_weile_2017,P63279,chaperone and proteostasis,Homo sapiens,159,UBC9_HUMAN_Weile_2017
+Hyperparameter-selection set,vkor1_human_chiasson_2020_abundance,Q9BQB6,transporter and channel,Homo sapiens,163,VKOR1_HUMAN_Chiasson_2020_abundance
+Hyperparameter-selection set,vkor1_human_chiasson_2020_activity,Q9BQB6,transporter and channel,Homo sapiens,163,VKOR1_HUMAN_Chiasson_2020_activity
+Held-out panel,ood_ca2,P00918,enzyme,Homo sapiens,260,Carbonic anhydrase 2
+Held-out panel,ood_lyz,P00698,enzyme,Gallus gallus,147,Lysozyme C (chicken)
+Held-out panel,ood_tryp,P00760,enzyme,Bos taurus,246,Cationic trypsin (bovine)
+Held-out panel,ood_gapdh,P04406,enzyme,Homo sapiens,335,GAPDH
+Held-out panel,ood_pgk1,P00558,enzyme,Homo sapiens,417,Phosphoglycerate kinase 1
+Held-out panel,ood_cdk2,P24941,kinase and signaling,Homo sapiens,298,Cyclin-dependent kinase 2
+Held-out panel,ood_pka,P17612,kinase and signaling,Homo sapiens,351,PKA catalytic subunit alpha
+Held-out panel,ood_abl1,P00519,kinase and signaling,Homo sapiens,252,Tyrosine-protein kinase ABL1
+Held-out panel,ood_akt1,P31749,kinase and signaling,Homo sapiens,480,RAC-alpha S/T kinase (AKT1)
+Held-out panel,ood_cdk1,P06493,kinase and signaling,Homo sapiens,297,Cyclin-dependent kinase 1
+Held-out panel,ood_glut1,P11166,transporter and channel,Homo sapiens,492,Glucose transporter 1 (SLC2A1)
+Held-out panel,ood_aqp1,P29972,transporter and channel,Homo sapiens,269,Aquaporin-1
+Held-out panel,ood_romk,P48048,transporter and channel,Homo sapiens,391,Inward-rectifier K+ channel (ROMK)
+Held-out panel,ood_esr1,P03372,transcription and DNA-binding,Homo sapiens,595,Estrogen receptor alpha
+Held-out panel,ood_ar,P10275,transcription and DNA-binding,Homo sapiens,920,Androgen receptor
+Held-out panel,ood_tbp,P20226,transcription and DNA-binding,Homo sapiens,339,TATA-box binding protein
+Held-out panel,ood_jun,P05412,transcription and DNA-binding,Homo sapiens,331,Transcription factor Jun
+Held-out panel,ood_groel,P0A6F5,chaperone and proteostasis,Escherichia coli,548,GroEL (60 kDa chaperonin)
+Held-out panel,ood_hsp60,P10809,chaperone and proteostasis,Homo sapiens,573,60 kDa heat shock protein (HSPD1)
+Held-out panel,ood_hsc70,P11142,chaperone and proteostasis,Homo sapiens,646,Heat shock cognate 71 kDa (HSPA8)
+Held-out panel,ood_hsp90,P07900,chaperone and proteostasis,Homo sapiens,732,HSP90-alpha (HSP90AA1)
+Held-out panel,ood_neur,P03468,viral,Influenza A virus,454,Influenza neuraminidase (N2)
+Held-out panel,ood_hivrt,P04585,viral,Human immunodeficiency virus type 1 group M subtype B (isolate HXB2),560,HIV-1 reverse transcriptase
+Held-out panel,ood_polio3c,P03311,viral,Foot-and-mouth disease virus (isolate -/Spain/S8c1SantaPau/1970 serotype C),213,Foot-and-mouth disease virus 3C protease
+Allostery panel,P31016,P31016,signaling scaffold,Rattus norvegicus,101,PSD-95 PDZ3 (rat DLG4)
+Allostery panel,P0ABQ4,P0ABQ4,enzyme,Escherichia coli,159,E. coli DHFR
+Allostery panel,P03023,P03023,transcription and DNA-binding,Escherichia coli,360,E. coli LacI
+Allostery panel,P69905,P69905,transporter and channel,Homo sapiens,142,Human hemoglobin alpha
+Allostery panel,P68871,P68871,transporter and channel,Homo sapiens,147,Human hemoglobin beta
+Allostery panel,P0A786,P0A786,enzyme,Escherichia coli,311,E. coli ATCase catalytic
+Allostery panel,P0A7F3,P0A7F3,enzyme,Escherichia coli,153,E. coli ATCase regulatory
+Allostery panel,P35557,P35557,enzyme,Homo sapiens,465,Human glucokinase
+Allostery panel,P0A6Y8,P0A6Y8,chaperone and proteostasis,Escherichia coli,638,E. coli DnaK
+Allostery panel,O15530,O15530,kinase and signaling,Homo sapiens,556,Human PDK1

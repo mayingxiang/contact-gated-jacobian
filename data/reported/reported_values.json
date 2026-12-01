@@ -1,0 +1,1577 @@
+{
+ "description": "Reported per-method summaries and paired comparisons (bootstrap 10,000 resamples, seed 0). Each row names its comparison label, method(s) and the SHA-256 of its cohort identity list.",
+ "n_boot": 10000,
+ "seed": 0,
+ "core_method_summary": [
+  {
+   "label": "curated_parents",
+   "method": "sca",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.44722857142857153,
+   "ci95_lo": 0.07936785714285717,
+   "ci95_hi": 0.8192914285714283
+  },
+  {
+   "label": "curated_parents",
+   "method": "esmc",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 2.171842857142857,
+   "ci95_lo": 1.5952960714285713,
+   "ci95_hi": 2.7597296428571423
+  },
+  {
+   "label": "curated_parents",
+   "method": "oracle_of3pred_adj",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.9105428571428571,
+   "ci95_lo": 0.4787214285714287,
+   "ci95_hi": 1.3680307142857144
+  },
+  {
+   "label": "curated_parents",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 2.912014285714286,
+   "ci95_lo": 2.2362396428571425,
+   "ci95_hi": 3.6230389285714284
+  },
+  {
+   "label": "dms_parents",
+   "method": "sca",
+   "n_required": 152,
+   "n_finite": 152,
+   "cohort_sha256": "6f206b1a47d9ff06f0ee0f5446613d431d4e6cebc0bfdca3a54b4c983ba0e839",
+   "mean": 2.3634281062661406,
+   "ci95_lo": 1.9294819316952234,
+   "ci95_hi": 2.897946183876681
+  },
+  {
+   "label": "dms_parents",
+   "method": "esmc",
+   "n_required": 152,
+   "n_finite": 152,
+   "cohort_sha256": "6f206b1a47d9ff06f0ee0f5446613d431d4e6cebc0bfdca3a54b4c983ba0e839",
+   "mean": 3.1425589624438772,
+   "ci95_lo": 2.631602852793371,
+   "ci95_hi": 3.683887557894654
+  },
+  {
+   "label": "dms_parents",
+   "method": "oracle_of3pred_adj",
+   "n_required": 152,
+   "n_finite": 152,
+   "cohort_sha256": "6f206b1a47d9ff06f0ee0f5446613d431d4e6cebc0bfdca3a54b4c983ba0e839",
+   "mean": 2.715991660541956,
+   "ci95_lo": 2.3646293833867778,
+   "ci95_hi": 3.0766150885780887
+  },
+  {
+   "label": "dms_parents",
+   "method": "esmc_of3gated_a5",
+   "n_required": 152,
+   "n_finite": 152,
+   "cohort_sha256": "6f206b1a47d9ff06f0ee0f5446613d431d4e6cebc0bfdca3a54b4c983ba0e839",
+   "mean": 3.692035118386587,
+   "ci95_lo": 3.1318052479255694,
+   "ci95_hi": 4.296654200182908
+  },
+  {
+   "label": "structure_parents",
+   "method": "sca",
+   "n_required": 128,
+   "n_finite": 128,
+   "cohort_sha256": "a4608db1db0868e23d51aad4d5b192ca3168f92c13d32f2f6fff29d4ab3a66fe",
+   "mean": 1.0703683976709963,
+   "ci95_lo": 0.8485211981221106,
+   "ci95_hi": 1.3030529436968277
+  },
+  {
+   "label": "structure_parents",
+   "method": "esmc",
+   "n_required": 128,
+   "n_finite": 128,
+   "cohort_sha256": "a4608db1db0868e23d51aad4d5b192ca3168f92c13d32f2f6fff29d4ab3a66fe",
+   "mean": 2.32837338492312,
+   "ci95_lo": 1.7677208217574385,
+   "ci95_hi": 2.912885762033437
+  },
+  {
+   "label": "structure_parents",
+   "method": "oracle_of3pred_adj",
+   "n_required": 128,
+   "n_finite": 128,
+   "cohort_sha256": "a4608db1db0868e23d51aad4d5b192ca3168f92c13d32f2f6fff29d4ab3a66fe",
+   "mean": 11.416116298800144,
+   "ci95_lo": 9.691230704541098,
+   "ci95_hi": 13.265627793642526
+  },
+  {
+   "label": "structure_parents",
+   "method": "esmc_of3gated_a5",
+   "n_required": 128,
+   "n_finite": 128,
+   "cohort_sha256": "a4608db1db0868e23d51aad4d5b192ca3168f92c13d32f2f6fff29d4ab3a66fe",
+   "mean": 6.597161848377867,
+   "ci95_lo": 5.687060428678326,
+   "ci95_hi": 7.569901859458719
+  },
+  {
+   "label": "coevolution",
+   "method": "sca",
+   "n_required": 196,
+   "n_finite": 196,
+   "cohort_sha256": "579a9e3093f530acc6da6dc2d6771ab907ba01f9220b271239173f29282ea363",
+   "mean": 9.824566068471572,
+   "ci95_lo": 8.030283211467262,
+   "ci95_hi": 11.830850485890636
+  },
+  {
+   "label": "coevolution",
+   "method": "esmc",
+   "n_required": 196,
+   "n_finite": 196,
+   "cohort_sha256": "579a9e3093f530acc6da6dc2d6771ab907ba01f9220b271239173f29282ea363",
+   "mean": 6.228843790958836,
+   "ci95_lo": 4.869859552935583,
+   "ci95_hi": 7.711144853439814
+  },
+  {
+   "label": "coevolution",
+   "method": "oracle_of3pred_adj",
+   "n_required": 196,
+   "n_finite": 196,
+   "cohort_sha256": "579a9e3093f530acc6da6dc2d6771ab907ba01f9220b271239173f29282ea363",
+   "mean": 5.497682597743487,
+   "ci95_lo": 4.554137365101259,
+   "ci95_hi": 6.499252735678554
+  },
+  {
+   "label": "coevolution",
+   "method": "esmc_of3gated_a5",
+   "n_required": 196,
+   "n_finite": 196,
+   "cohort_sha256": "579a9e3093f530acc6da6dc2d6771ab907ba01f9220b271239173f29282ea363",
+   "mean": 7.247086731732967,
+   "ci95_lo": 5.734250379950463,
+   "ci95_hi": 8.931754213004899
+  },
+  {
+   "label": "heldout",
+   "method": "esmc",
+   "n_required": 24,
+   "n_finite": 24,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9",
+   "mean": 4.18225,
+   "ci95_lo": 2.8004124999999997,
+   "ci95_hi": 5.7697375
+  },
+  {
+   "label": "heldout",
+   "method": "esmc_of3gated_a5",
+   "n_required": 24,
+   "n_finite": 24,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9",
+   "mean": 4.999041666666667,
+   "ci95_lo": 3.339202083333333,
+   "ci95_hi": 6.941860416666666
+  },
+  {
+   "label": "heldout",
+   "method": "oracle_of3pred_adj",
+   "n_required": 24,
+   "n_finite": 24,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9",
+   "mean": 2.3009166666666663,
+   "ci95_lo": 1.5075364583333335,
+   "ci95_hi": 3.215922916666666
+  },
+  {
+   "label": "orthosteric",
+   "method": "esmc",
+   "n_required": 9,
+   "n_finite": 9,
+   "cohort_sha256": "561d4f2828ee54d743ea4f6eefd624740aeab7d297887f97b8ae9b2dd8e66f52",
+   "mean": 3.840777777777778,
+   "ci95_lo": 2.8637611111111108,
+   "ci95_hi": 4.918808333333333
+  },
+  {
+   "label": "orthosteric",
+   "method": "esmc_of3gated_a5",
+   "n_required": 9,
+   "n_finite": 9,
+   "cohort_sha256": "561d4f2828ee54d743ea4f6eefd624740aeab7d297887f97b8ae9b2dd8e66f52",
+   "mean": 4.681444444444445,
+   "ci95_lo": 3.177438888888889,
+   "ci95_hi": 6.3153944444444425
+  },
+  {
+   "label": "orthosteric",
+   "method": "oracle_of3pred_adj",
+   "n_required": 9,
+   "n_finite": 9,
+   "cohort_sha256": "561d4f2828ee54d743ea4f6eefd624740aeab7d297887f97b8ae9b2dd8e66f52",
+   "mean": 0.6008888888888887,
+   "ci95_lo": -0.5142916666666666,
+   "ci95_hi": 1.7426666666666666
+  },
+  {
+   "label": "binding",
+   "method": "esmc",
+   "n_required": 52,
+   "n_finite": 52,
+   "cohort_sha256": "b610ad8bc1c56b8b470c3115c8e8d0677385a8a703ab852b672d4d4765afefd4",
+   "mean": 2.4148461538461534,
+   "ci95_lo": 1.7359836538461537,
+   "ci95_hi": 3.1090259615384612
+  },
+  {
+   "label": "binding",
+   "method": "esmc_of3gated_a5",
+   "n_required": 52,
+   "n_finite": 52,
+   "cohort_sha256": "b610ad8bc1c56b8b470c3115c8e8d0677385a8a703ab852b672d4d4765afefd4",
+   "mean": 3.3287884615384624,
+   "ci95_lo": 2.5704307692307697,
+   "ci95_hi": 4.104064903846154
+  },
+  {
+   "label": "active",
+   "method": "esmc",
+   "n_required": 24,
+   "n_finite": 24,
+   "cohort_sha256": "1a56cc8fe10b50a1568d0ad8bafef21d48d71c118ae67f3e70ced67c9a6888d2",
+   "mean": 1.6645416666666666,
+   "ci95_lo": 1.2268270833333332,
+   "ci95_hi": 2.057959375
+  },
+  {
+   "label": "active",
+   "method": "esmc_of3gated_a5",
+   "n_required": 24,
+   "n_finite": 24,
+   "cohort_sha256": "1a56cc8fe10b50a1568d0ad8bafef21d48d71c118ae67f3e70ced67c9a6888d2",
+   "mean": 2.0389166666666667,
+   "ci95_lo": 1.5143260416666666,
+   "ci95_hi": 2.537259375
+  },
+  {
+   "label": "interface",
+   "method": "esmc",
+   "n_required": 105,
+   "n_finite": 105,
+   "cohort_sha256": "281060b08374b45df855902ab4e5ae8be25237ac5e1852644af77074331a42e0",
+   "mean": 0.6557904761904761,
+   "ci95_lo": 0.214,
+   "ci95_hi": 1.1039033333333332
+  },
+  {
+   "label": "interface",
+   "method": "esmc_of3gated_a5",
+   "n_required": 105,
+   "n_finite": 105,
+   "cohort_sha256": "281060b08374b45df855902ab4e5ae8be25237ac5e1852644af77074331a42e0",
+   "mean": 0.1922,
+   "ci95_lo": -0.28781071428571425,
+   "ci95_hi": 0.7322471428571428
+  },
+  {
+   "label": "structure_parents",
+   "method": "esmc_of3gated_shuf_a5",
+   "n_required": 128,
+   "n_finite": 128,
+   "cohort_sha256": "a4608db1db0868e23d51aad4d5b192ca3168f92c13d32f2f6fff29d4ab3a66fe",
+   "mean": 2.144609132758239,
+   "ci95_lo": 1.669886790765161,
+   "ci95_hi": 2.6602151916455057
+  }
+ ],
+ "core_paired_summary": [
+  {
+   "label": "active",
+   "method": "esmc_of3gated_a5",
+   "reference": "esmc",
+   "n_required": 24,
+   "n_finite": 24,
+   "cohort_sha256": "1a56cc8fe10b50a1568d0ad8bafef21d48d71c118ae67f3e70ced67c9a6888d2",
+   "mean": 0.37437500000000007,
+   "ci95_lo": 0.024159375000000118,
+   "ci95_hi": 0.7130989583333335,
+   "wilcoxon_p": 0.0031430721282958984
+  },
+  {
+   "label": "curated_parents",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.7401714285714285,
+   "ci95_lo": 0.43054035714285716,
+   "ci95_hi": 1.0638296428571428,
+   "reference": "esmc",
+   "wilcoxon_p": 2.3048840330585655e-05
+  },
+  {
+   "label": "heldout",
+   "method": "esmc_of3gated_a5",
+   "n_required": 24,
+   "n_finite": 24,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9",
+   "mean": 0.8167916666666666,
+   "ci95_lo": 0.29312291666666673,
+   "ci95_hi": 1.4050010416666667,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0025163888931274414
+  },
+  {
+   "label": "heldout",
+   "method": "esmc_of3gated_a5",
+   "n_required": 24,
+   "n_finite": 24,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9",
+   "mean": 2.6981249999999997,
+   "ci95_lo": 1.3049864583333333,
+   "ci95_hi": 4.025720833333333,
+   "reference": "oracle_of3pred_adj",
+   "wilcoxon_p": 0.0004944801330566406
+  },
+  {
+   "label": "orthosteric",
+   "method": "esmc_of3gated_a5",
+   "n_required": 9,
+   "n_finite": 9,
+   "cohort_sha256": "561d4f2828ee54d743ea4f6eefd624740aeab7d297887f97b8ae9b2dd8e66f52",
+   "mean": 0.8406666666666668,
+   "ci95_lo": 0.03621944444444464,
+   "ci95_hi": 1.809113888888889,
+   "reference": "esmc",
+   "wilcoxon_p": 0.07421875
+  },
+  {
+   "label": "orthosteric",
+   "method": "esmc_of3gated_a5",
+   "n_required": 9,
+   "n_finite": 9,
+   "cohort_sha256": "561d4f2828ee54d743ea4f6eefd624740aeab7d297887f97b8ae9b2dd8e66f52",
+   "mean": 4.080555555555557,
+   "ci95_lo": 2.8234250000000003,
+   "ci95_hi": 5.414666666666666,
+   "reference": "oracle_of3pred_adj",
+   "wilcoxon_p": 0.00390625
+  },
+  {
+   "label": "binding",
+   "method": "esmc_of3gated_a5",
+   "n_required": 52,
+   "n_finite": 52,
+   "cohort_sha256": "b610ad8bc1c56b8b470c3115c8e8d0677385a8a703ab852b672d4d4765afefd4",
+   "mean": 0.9139423076923077,
+   "ci95_lo": 0.6342288461538463,
+   "ci95_hi": 1.2101115384615386,
+   "reference": "esmc",
+   "wilcoxon_p": 2.2510922528594679e-07
+  },
+  {
+   "label": "interface",
+   "method": "esmc_of3gated_a5",
+   "n_required": 105,
+   "n_finite": 105,
+   "cohort_sha256": "281060b08374b45df855902ab4e5ae8be25237ac5e1852644af77074331a42e0",
+   "mean": -0.4635904761904761,
+   "ci95_lo": -0.7925652380952378,
+   "ci95_hi": -0.12773952380952378,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0029118161269623775
+  }
+ ],
+ "ladder_method_summary": [
+  {
+   "label": "coupling_controls",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 2.912014285714286,
+   "ci95_lo": 2.2362396428571425,
+   "ci95_hi": 3.6230389285714284
+  },
+  {
+   "label": "coupling_controls__cons_of3gated_a5_vs_esmc",
+   "method": "cons_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 2.8035714285714284,
+   "ci95_lo": 2.1813857142857147,
+   "ci95_hi": 3.4489675000000006
+  },
+  {
+   "label": "coupling_controls__cons_vs_esmc",
+   "method": "cons",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 2.291071428571428,
+   "ci95_lo": 1.6806328571428573,
+   "ci95_hi": 2.9530307142857133
+  },
+  {
+   "label": "coupling_controls__esmc_attn_of3gated_a5_vs_esmc",
+   "method": "esmc_attn_of3gated_a5",
+   "n_required": 65,
+   "n_finite": 65,
+   "cohort_sha256": "4fe642d3439c0a59e2de19e0d521f3e52745e9d24a975d74577ee849fcb3e726",
+   "mean": 0.5270307692307692,
+   "ci95_lo": 0.06627769230769229,
+   "ci95_hi": 1.0019426923076924
+  },
+  {
+   "label": "coupling_controls__dca_of3gated_a5_vs_esmc",
+   "method": "dca_of3gated_a5",
+   "n_required": 66,
+   "n_finite": 66,
+   "cohort_sha256": "68c357a607d2120eccccce9b374a53b39acf1f5086c4b7c9212ddc857774fe70",
+   "mean": -0.8712272727272727,
+   "ci95_lo": -1.2280291666666665,
+   "ci95_hi": -0.5267204545454547
+  },
+  {
+   "label": "coupling_controls__mi_of3gated_a5_vs_esmc",
+   "method": "mi_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 2.2045714285714286,
+   "ci95_lo": 1.7320275000000003,
+   "ci95_hi": 2.6973953571428564
+  },
+  {
+   "label": "coupling_controls__mpnn_of3gated_a5_vs_esmc",
+   "method": "mpnn_of3gated_a5",
+   "n_required": 50,
+   "n_finite": 50,
+   "cohort_sha256": "e28221aecd49010ae535875087f8710ca7bf5877cdaa4330434878ad43702507",
+   "mean": 1.03806,
+   "ci95_lo": 0.5133585,
+   "ci95_hi": 1.6219004999999997
+  }
+ ],
+ "alternative_paired_summary": [
+  {
+   "label": "alpha_controls__esmc_of3gated_a0p5_vs_esmc",
+   "method": "esmc_of3gated_a0p5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.23635714285714282,
+   "ci95_lo": 0.08897892857142868,
+   "ci95_hi": 0.3901882142857142,
+   "reference": "esmc",
+   "wilcoxon_p": 0.003915865855145241
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_a1_vs_esmc",
+   "method": "esmc_of3gated_a1",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.37820000000000004,
+   "ci95_lo": 0.1795953571428572,
+   "ci95_hi": 0.5987307142857143,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0020758220783030574
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_a2_vs_esmc",
+   "method": "esmc_of3gated_a2",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.4044000000000001,
+   "ci95_lo": 0.16539607142857143,
+   "ci95_hi": 0.6473732142857143,
+   "reference": "esmc",
+   "wilcoxon_p": 0.001337921327629226
+  },
+  {
+   "label": "alpha_controls",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.7401714285714285,
+   "ci95_lo": 0.43054035714285716,
+   "ci95_hi": 1.0638296428571428,
+   "reference": "esmc",
+   "wilcoxon_p": 2.3048840330585655e-05
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_a10_vs_esmc",
+   "method": "esmc_of3gated_a10",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.5610857142857142,
+   "ci95_lo": 0.16629571428571457,
+   "ci95_hi": 0.9862875,
+   "reference": "esmc",
+   "wilcoxon_p": 0.006698920638032225
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+   "method": "esmc_of3gated_shuf_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.015128571428571456,
+   "ci95_lo": -0.25315857142857146,
+   "ci95_hi": 0.2737867857142858,
+   "reference": "esmc",
+   "wilcoxon_p": 0.38107589747251036
+  }
+ ],
+ "readout_paired_summary": [
+  {
+   "label": "readout_t1.0_n1",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.17402857142857145,
+   "ci95_lo": -0.19477857142857102,
+   "ci95_hi": 0.5477310714285717,
+   "reference": "esmc",
+   "wilcoxon_p": 0.245654151485996
+  },
+  {
+   "label": "readout_t1.0_n2",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.6860142857142858,
+   "ci95_lo": 0.21724892857142858,
+   "ci95_hi": 1.1853224999999998,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0068207148272809315
+  },
+  {
+   "label": "readout_t1.0_n3",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.8966714285714286,
+   "ci95_lo": 0.48901571428571444,
+   "ci95_hi": 1.3303964285714287,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0001634270848975413
+  },
+  {
+   "label": "readout_t1.0_n5",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.7510999999999999,
+   "ci95_lo": 0.37137928571428586,
+   "ci95_hi": 1.1557121428571429,
+   "reference": "esmc",
+   "wilcoxon_p": 0.000996865236798368
+  },
+  {
+   "label": "readout_t1.0_n8",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.6025571428571429,
+   "ci95_lo": 0.25209250000000033,
+   "ci95_hi": 0.9882771428571426,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0036286833349629213
+  },
+  {
+   "label": "readout_t1.0_n10",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.45155714285714277,
+   "ci95_lo": 0.1234707142857145,
+   "ci95_hi": 0.8253660714285713,
+   "reference": "esmc",
+   "wilcoxon_p": 0.013424686949835533
+  },
+  {
+   "label": "readout_t1.25_n1",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.00957142857142856,
+   "ci95_lo": -0.40664035714285696,
+   "ci95_hi": 0.44665999999999995,
+   "reference": "esmc",
+   "wilcoxon_p": 0.8156220796327872
+  },
+  {
+   "label": "readout_t1.25_n2",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.6195428571428572,
+   "ci95_lo": 0.12659750000000008,
+   "ci95_hi": 1.1194042857142856,
+   "reference": "esmc",
+   "wilcoxon_p": 0.02185197530548654
+  },
+  {
+   "label": "readout_t1.25_n3",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 1.1181571428571426,
+   "ci95_lo": 0.6887625000000003,
+   "ci95_hi": 1.5805860714285713,
+   "reference": "esmc",
+   "wilcoxon_p": 1.6045102860956538e-05
+  },
+  {
+   "label": "readout_t1.25_n5",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.6686714285714284,
+   "ci95_lo": 0.31661249999999996,
+   "ci95_hi": 1.0389064285714285,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0007378479585365368
+  },
+  {
+   "label": "readout_t1.25_n8",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.48608571428571423,
+   "ci95_lo": 0.17295464285714293,
+   "ci95_hi": 0.8186496428571429,
+   "reference": "esmc",
+   "wilcoxon_p": 0.005187344794105816
+  },
+  {
+   "label": "readout_t1.25_n10",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.32004285714285713,
+   "ci95_lo": 0.0028060714285715236,
+   "ci95_hi": 0.6720771428571428,
+   "reference": "esmc",
+   "wilcoxon_p": 0.06510958592672283
+  },
+  {
+   "label": "readout_t1.5_n1",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.002900000000000074,
+   "ci95_lo": -0.45809964285714244,
+   "ci95_hi": 0.4757635714285714,
+   "reference": "esmc",
+   "wilcoxon_p": 0.5925690295569908
+  },
+  {
+   "label": "readout_t1.5_n2",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.599757142857143,
+   "ci95_lo": 0.09255892857142878,
+   "ci95_hi": 1.1123174999999998,
+   "reference": "esmc",
+   "wilcoxon_p": 0.00682059069556058
+  },
+  {
+   "label": "readout_t1.5_n3",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 1.1055857142857144,
+   "ci95_lo": 0.6562242857142859,
+   "ci95_hi": 1.5781882142857142,
+   "reference": "esmc",
+   "wilcoxon_p": 9.804945980370881e-06
+  },
+  {
+   "label": "readout_t1.5_n5",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.7401714285714285,
+   "ci95_lo": 0.43054035714285716,
+   "ci95_hi": 1.0638296428571428,
+   "reference": "esmc",
+   "wilcoxon_p": 2.3048840330585655e-05
+  },
+  {
+   "label": "readout_t1.5_n8",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.5541999999999999,
+   "ci95_lo": 0.28042607142857146,
+   "ci95_hi": 0.8609750000000002,
+   "reference": "esmc",
+   "wilcoxon_p": 0.00031537611187884063
+  },
+  {
+   "label": "readout_t1.5_n10",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.36091428571428563,
+   "ci95_lo": 0.057798928571428605,
+   "ci95_hi": 0.6969167857142857,
+   "reference": "esmc",
+   "wilcoxon_p": 0.04815004728934264
+  },
+  {
+   "label": "readout_t1.75_n1",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": -0.1888714285714285,
+   "ci95_lo": -0.6915842857142854,
+   "ci95_hi": 0.32828714285714294,
+   "reference": "esmc",
+   "wilcoxon_p": 0.6777729600903188
+  },
+  {
+   "label": "readout_t1.75_n2",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.41958571428571434,
+   "ci95_lo": -0.10182035714285687,
+   "ci95_hi": 0.931455357142857,
+   "reference": "esmc",
+   "wilcoxon_p": 0.020512074206937524
+  },
+  {
+   "label": "readout_t1.75_n3",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.9605714285714285,
+   "ci95_lo": 0.4678071428571431,
+   "ci95_hi": 1.4730314285714285,
+   "reference": "esmc",
+   "wilcoxon_p": 0.00017143012077887687
+  },
+  {
+   "label": "readout_t1.75_n5",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.6534,
+   "ci95_lo": 0.3293128571428572,
+   "ci95_hi": 0.9878467857142861,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0006220669547320764
+  },
+  {
+   "label": "readout_t1.75_n8",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.5262857142857144,
+   "ci95_lo": 0.22472178571428586,
+   "ci95_hi": 0.8570875000000001,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0018959655998553304
+  },
+  {
+   "label": "readout_t1.75_n10",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.44537142857142864,
+   "ci95_lo": 0.15965678571428565,
+   "ci95_hi": 0.7623039285714288,
+   "reference": "esmc",
+   "wilcoxon_p": 0.003916106367825475
+  },
+  {
+   "label": "readout_t2.0_n1",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": -0.18400000000000002,
+   "ci95_lo": -0.7583125000000001,
+   "ci95_hi": 0.3975382142857142,
+   "reference": "esmc",
+   "wilcoxon_p": 0.7627002495066423
+  },
+  {
+   "label": "readout_t2.0_n2",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.3391285714285715,
+   "ci95_lo": -0.18675428571428562,
+   "ci95_hi": 0.8541253571428571,
+   "reference": "esmc",
+   "wilcoxon_p": 0.06598432984040412
+  },
+  {
+   "label": "readout_t2.0_n3",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.9788142857142856,
+   "ci95_lo": 0.4929996428571429,
+   "ci95_hi": 1.4660575,
+   "reference": "esmc",
+   "wilcoxon_p": 4.3770512164010376e-05
+  },
+  {
+   "label": "readout_t2.0_n5",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.7837142857142857,
+   "ci95_lo": 0.4376414285714287,
+   "ci95_hi": 1.1416721428571432,
+   "reference": "esmc",
+   "wilcoxon_p": 0.00011366117199781086
+  },
+  {
+   "label": "readout_t2.0_n8",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.5495857142857143,
+   "ci95_lo": 0.23696535714285724,
+   "ci95_hi": 0.8829339285714286,
+   "reference": "esmc",
+   "wilcoxon_p": 0.000926939494611518
+  },
+  {
+   "label": "readout_t2.0_n10",
+   "method": "esmc_of3gated_a5",
+   "n_required": 70,
+   "n_finite": 70,
+   "cohort_sha256": "23ae6d420c8a94beb17d30792ffca54b40d5a937d9773eb91747c8b780e2e674",
+   "mean": 0.5046571428571429,
+   "ci95_lo": 0.1895282142857143,
+   "ci95_hi": 0.8467442857142858,
+   "reference": "esmc",
+   "wilcoxon_p": 0.0015783019903815318
+  }
+ ],
+ "readout_coverage_summary": [
+  {
+   "label": "readout_t1.5_n1",
+   "method": "esmc",
+   "n_proteins": 70,
+   "pooled_sector_res": 2007,
+   "pooled_overlap": 264,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n1",
+   "method": "esmc_of3gated_a5",
+   "n_proteins": 70,
+   "pooled_sector_res": 1585,
+   "pooled_overlap": 205,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n2",
+   "method": "esmc",
+   "n_proteins": 70,
+   "pooled_sector_res": 3403,
+   "pooled_overlap": 323,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n2",
+   "method": "esmc_of3gated_a5",
+   "n_proteins": 70,
+   "pooled_sector_res": 2502,
+   "pooled_overlap": 302,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n3",
+   "method": "esmc",
+   "n_proteins": 70,
+   "pooled_sector_res": 4696,
+   "pooled_overlap": 385,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n3",
+   "method": "esmc_of3gated_a5",
+   "n_proteins": 70,
+   "pooled_sector_res": 3343,
+   "pooled_overlap": 413,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n5",
+   "method": "esmc",
+   "n_proteins": 70,
+   "pooled_sector_res": 6982,
+   "pooled_overlap": 501,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n5",
+   "method": "esmc_of3gated_a5",
+   "n_proteins": 70,
+   "pooled_sector_res": 5031,
+   "pooled_overlap": 492,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n8",
+   "method": "esmc",
+   "n_proteins": 70,
+   "pooled_sector_res": 9696,
+   "pooled_overlap": 608,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n8",
+   "method": "esmc_of3gated_a5",
+   "n_proteins": 70,
+   "pooled_sector_res": 6944,
+   "pooled_overlap": 553,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n10",
+   "method": "esmc",
+   "n_proteins": 70,
+   "pooled_sector_res": 11263,
+   "pooled_overlap": 660,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  },
+  {
+   "label": "readout_t1.5_n10",
+   "method": "esmc_of3gated_a5",
+   "n_proteins": 70,
+   "pooled_sector_res": 8067,
+   "pooled_overlap": 580,
+   "pooled_func_res": 1040,
+   "pooled_universe": 27336
+  }
+ ],
+ "small_panel_points": [
+  {
+   "label": "heldout",
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9",
+   "identities": [
+    "ood_abl1",
+    "ood_akt1",
+    "ood_aqp1",
+    "ood_ar",
+    "ood_ca2",
+    "ood_cdk1",
+    "ood_cdk2",
+    "ood_esr1",
+    "ood_gapdh",
+    "ood_glut1",
+    "ood_groel",
+    "ood_hivrt",
+    "ood_hsc70",
+    "ood_hsp60",
+    "ood_hsp90",
+    "ood_jun",
+    "ood_lyz",
+    "ood_neur",
+    "ood_pgk1",
+    "ood_pka",
+    "ood_polio3c",
+    "ood_romk",
+    "ood_tbp",
+    "ood_tryp"
+   ],
+   "values": {
+    "esmc": [
+     1.877,
+     6.402,
+     1.588,
+     16.16,
+     5.676,
+     5.767,
+     8.388,
+     10.659,
+     3.432,
+     4.959,
+     4.017,
+     2.973,
+     2.681,
+     4.468,
+     3.5,
+     1.648,
+     1.701,
+     -1.125,
+     6.791,
+     4.978,
+     1.365,
+     -1.676,
+     2.022,
+     2.123
+    ],
+    "esmc_of3gated_a5": [
+     2.648,
+     6.758,
+     2.167,
+     19.732,
+     3.95,
+     5.356,
+     7.785,
+     15.921,
+     3.598,
+     5.819,
+     3.773,
+     3.754,
+     2.693,
+     5.691,
+     3.759,
+     2.683,
+     2.119,
+     -1.246,
+     7.143,
+     6.325,
+     1.703,
+     -1.183,
+     4.22,
+     4.809
+    ],
+    "oracle_of3pred_adj": [
+     1.957,
+     2.402,
+     1.39,
+     9.18,
+     1.592,
+     0.89,
+     0.869,
+     7.417,
+     0.878,
+     -0.141,
+     1.127,
+     2.954,
+     2.521,
+     2.932,
+     -0.192,
+     2.149,
+     1.202,
+     3.06,
+     1.389,
+     4.43,
+     -0.567,
+     3.842,
+     2.804,
+     1.137
+    ]
+   }
+  },
+  {
+   "label": "orthosteric",
+   "cohort_sha256": "561d4f2828ee54d743ea4f6eefd624740aeab7d297887f97b8ae9b2dd8e66f52",
+   "identities": [
+    "allo_atcase_cat",
+    "allo_dhfr",
+    "allo_dnak",
+    "allo_gck",
+    "allo_hba",
+    "allo_hbb",
+    "allo_laci",
+    "allo_pdk1",
+    "allo_psd95_pdz3"
+   ],
+   "values": {
+    "esmc": [
+     6.895,
+     3.758,
+     4.47,
+     5.705,
+     2.121,
+     2.272,
+     2.043,
+     3.322,
+     3.981
+    ],
+    "esmc_of3gated_a5": [
+     7.026,
+     3.888,
+     4.801,
+     9.632,
+     0.927,
+     2.697,
+     3.184,
+     5.155,
+     4.823
+    ],
+    "oracle_of3pred_adj": [
+     -0.948,
+     0.83,
+     1.869,
+     3.92,
+     0.389,
+     -1.116,
+     -2.293,
+     1.125,
+     1.632
+    ]
+   }
+  }
+ ],
+ "class_summary": [
+  {
+   "label": "curated_parents",
+   "sample_class": "other",
+   "n": 1,
+   "cohort_sha256": "c54ff862d4ac4b16638e78d1759f128e2bc211a4c47699fc0621819955382739",
+   "methods": {
+    "esmc": {
+     "mean": 0.141
+    },
+    "esmc_of3gated_a5": {
+     "mean": 0.833
+    }
+   },
+   "paired": {
+    "label": "curated_parents",
+    "arm": "matched",
+    "method": "esmc_of3gated_a5",
+    "reference": "esmc",
+    "n_required": 1,
+    "n_finite": 1,
+    "cohort_sha256": "c54ff862d4ac4b16638e78d1759f128e2bc211a4c47699fc0621819955382739",
+    "mean": 0.692,
+    "ci95_lo": 0.692,
+    "ci95_hi": 0.692,
+    "wilcoxon_p": 1
+   }
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+   "sample_class": "other",
+   "n": 1,
+   "cohort_sha256": "c54ff862d4ac4b16638e78d1759f128e2bc211a4c47699fc0621819955382739",
+   "methods": {
+    "esmc": {
+     "mean": 0.141
+    },
+    "esmc_of3gated_shuf_a5": {
+     "mean": 0.783
+    }
+   },
+   "paired": {
+    "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+    "arm": "matched",
+    "method": "esmc_of3gated_shuf_a5",
+    "reference": "esmc",
+    "n_required": 1,
+    "n_finite": 1,
+    "cohort_sha256": "c54ff862d4ac4b16638e78d1759f128e2bc211a4c47699fc0621819955382739",
+    "mean": 0.642,
+    "ci95_lo": 0.642,
+    "ci95_hi": 0.642,
+    "wilcoxon_p": 1
+   }
+  },
+  {
+   "label": "curated_parents",
+   "sample_class": "chaperone_proteostasis",
+   "n": 6,
+   "cohort_sha256": "ba0ccf5018dbb1cd3e5a6d009b9709a8d8cbda286dd2689be0a42d337aa62e17",
+   "methods": {
+    "esmc": {
+     "mean": 4.861833333333333
+    },
+    "esmc_of3gated_a5": {
+     "mean": 4.7735
+    }
+   },
+   "paired": {
+    "label": "curated_parents",
+    "arm": "matched",
+    "method": "esmc_of3gated_a5",
+    "n_required": 6,
+    "n_finite": 6,
+    "cohort_sha256": "ba0ccf5018dbb1cd3e5a6d009b9709a8d8cbda286dd2689be0a42d337aa62e17",
+    "mean": -0.08833333333333322,
+    "ci95_lo": -0.4925,
+    "ci95_hi": 0.33416666666666694,
+    "reference": "esmc",
+    "wilcoxon_p": 0.5625
+   }
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+   "sample_class": "chaperone_proteostasis",
+   "n": 6,
+   "cohort_sha256": "ba0ccf5018dbb1cd3e5a6d009b9709a8d8cbda286dd2689be0a42d337aa62e17",
+   "methods": {
+    "esmc": {
+     "mean": 4.861833333333333
+    },
+    "esmc_of3gated_shuf_a5": {
+     "mean": 4.934833333333334
+    }
+   },
+   "paired": {
+    "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+    "arm": "matched",
+    "method": "esmc_of3gated_shuf_a5",
+    "n_required": 6,
+    "n_finite": 6,
+    "cohort_sha256": "ba0ccf5018dbb1cd3e5a6d009b9709a8d8cbda286dd2689be0a42d337aa62e17",
+    "mean": 0.07300000000000025,
+    "ci95_lo": -0.8336666666666667,
+    "ci95_hi": 0.8308333333333339,
+    "reference": "esmc",
+    "wilcoxon_p": 0.84375
+   }
+  },
+  {
+   "label": "curated_parents",
+   "sample_class": "enzyme",
+   "n": 26,
+   "cohort_sha256": "ca8c255c32cd8bd74f0d3ad1cb184b6c5473f733000ea18f1389ac17984d93c1",
+   "methods": {
+    "esmc": {
+     "mean": 2.087076923076923
+    },
+    "esmc_of3gated_a5": {
+     "mean": 3.2463846153846156
+    }
+   },
+   "paired": {
+    "label": "curated_parents",
+    "arm": "matched",
+    "method": "esmc_of3gated_a5",
+    "n_required": 26,
+    "n_finite": 26,
+    "cohort_sha256": "ca8c255c32cd8bd74f0d3ad1cb184b6c5473f733000ea18f1389ac17984d93c1",
+    "mean": 1.1593076923076924,
+    "ci95_lo": 0.7305942307692309,
+    "ci95_hi": 1.6267778846153846,
+    "reference": "esmc",
+    "wilcoxon_p": 6.16908073425293e-06
+   }
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+   "sample_class": "enzyme",
+   "n": 26,
+   "cohort_sha256": "ca8c255c32cd8bd74f0d3ad1cb184b6c5473f733000ea18f1389ac17984d93c1",
+   "methods": {
+    "esmc": {
+     "mean": 2.087076923076923
+    },
+    "esmc_of3gated_shuf_a5": {
+     "mean": 2.186961538461538
+    }
+   },
+   "paired": {
+    "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+    "arm": "matched",
+    "method": "esmc_of3gated_shuf_a5",
+    "n_required": 26,
+    "n_finite": 26,
+    "cohort_sha256": "ca8c255c32cd8bd74f0d3ad1cb184b6c5473f733000ea18f1389ac17984d93c1",
+    "mean": 0.09988461538461536,
+    "ci95_lo": -0.4693115384615385,
+    "ci95_hi": 0.6261009615384614,
+    "reference": "esmc",
+    "wilcoxon_p": 0.42270219326019287
+   }
+  },
+  {
+   "label": "curated_parents",
+   "sample_class": "kinase_signaling",
+   "n": 14,
+   "cohort_sha256": "14f888a7921f8bcd33f5cc0bea318193b25bd23be220e4a778436d034bb0ff9b",
+   "methods": {
+    "esmc": {
+     "mean": 3.5382142857142855
+    },
+    "esmc_of3gated_a5": {
+     "mean": 4.148428571428572
+    }
+   },
+   "paired": {
+    "label": "curated_parents",
+    "arm": "matched",
+    "method": "esmc_of3gated_a5",
+    "n_required": 14,
+    "n_finite": 14,
+    "cohort_sha256": "14f888a7921f8bcd33f5cc0bea318193b25bd23be220e4a778436d034bb0ff9b",
+    "mean": 0.6102142857142859,
+    "ci95_lo": -0.013217857142856924,
+    "ci95_hi": 1.2613571428571428,
+    "reference": "esmc",
+    "wilcoxon_p": 0.10400390625
+   }
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+   "sample_class": "kinase_signaling",
+   "n": 14,
+   "cohort_sha256": "14f888a7921f8bcd33f5cc0bea318193b25bd23be220e4a778436d034bb0ff9b",
+   "methods": {
+    "esmc": {
+     "mean": 3.5382142857142855
+    },
+    "esmc_of3gated_shuf_a5": {
+     "mean": 3.419
+    }
+   },
+   "paired": {
+    "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+    "arm": "matched",
+    "method": "esmc_of3gated_shuf_a5",
+    "n_required": 14,
+    "n_finite": 14,
+    "cohort_sha256": "14f888a7921f8bcd33f5cc0bea318193b25bd23be220e4a778436d034bb0ff9b",
+    "mean": -0.11921428571428569,
+    "ci95_lo": -0.6535035714285713,
+    "ci95_hi": 0.3205750000000001,
+    "reference": "esmc",
+    "wilcoxon_p": 0.9031982421875
+   }
+  },
+  {
+   "label": "curated_parents",
+   "sample_class": "transcription_dna_binding",
+   "n": 4,
+   "cohort_sha256": "4061273a8c083343d8d81f7d96572afce7c82dc9e7fde2a2dbf121c2df9fdf25",
+   "methods": {
+    "esmc": {
+     "mean": 0.062249999999999917
+    },
+    "esmc_of3gated_a5": {
+     "mean": 2.04575
+    }
+   },
+   "paired": {
+    "label": "curated_parents",
+    "arm": "matched",
+    "method": "esmc_of3gated_a5",
+    "n_required": 4,
+    "n_finite": 4,
+    "cohort_sha256": "4061273a8c083343d8d81f7d96572afce7c82dc9e7fde2a2dbf121c2df9fdf25",
+    "mean": 1.9835000000000003,
+    "ci95_lo": 0.252,
+    "ci95_hi": 4.3125,
+    "reference": "esmc",
+    "wilcoxon_p": 0.25
+   }
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+   "sample_class": "transcription_dna_binding",
+   "n": 4,
+   "cohort_sha256": "4061273a8c083343d8d81f7d96572afce7c82dc9e7fde2a2dbf121c2df9fdf25",
+   "methods": {
+    "esmc": {
+     "mean": 0.062249999999999917
+    },
+    "esmc_of3gated_shuf_a5": {
+     "mean": -0.24849999999999994
+    }
+   },
+   "paired": {
+    "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+    "arm": "matched",
+    "method": "esmc_of3gated_shuf_a5",
+    "n_required": 4,
+    "n_finite": 4,
+    "cohort_sha256": "4061273a8c083343d8d81f7d96572afce7c82dc9e7fde2a2dbf121c2df9fdf25",
+    "mean": -0.31074999999999986,
+    "ci95_lo": -1.2734999999999999,
+    "ci95_hi": 0.2625000000000003,
+    "reference": "esmc",
+    "wilcoxon_p": 1
+   }
+  },
+  {
+   "label": "curated_parents",
+   "sample_class": "transporter_channel",
+   "n": 8,
+   "cohort_sha256": "d8839ac2a7898514fe7a3181164fc91d4e99f7003c883609125776fa2317986e",
+   "methods": {
+    "esmc": {
+     "mean": 1.48425
+    },
+    "esmc_of3gated_a5": {
+     "mean": 2.2375000000000003
+    }
+   },
+   "paired": {
+    "label": "curated_parents",
+    "arm": "matched",
+    "method": "esmc_of3gated_a5",
+    "n_required": 8,
+    "n_finite": 8,
+    "cohort_sha256": "d8839ac2a7898514fe7a3181164fc91d4e99f7003c883609125776fa2317986e",
+    "mean": 0.75325,
+    "ci95_lo": -0.10939999999999964,
+    "ci95_hi": 1.6105,
+    "reference": "esmc",
+    "wilcoxon_p": 0.1484375
+   }
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+   "sample_class": "transporter_channel",
+   "n": 8,
+   "cohort_sha256": "d8839ac2a7898514fe7a3181164fc91d4e99f7003c883609125776fa2317986e",
+   "methods": {
+    "esmc": {
+     "mean": 1.48425
+    },
+    "esmc_of3gated_shuf_a5": {
+     "mean": 1.293375
+    }
+   },
+   "paired": {
+    "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+    "arm": "matched",
+    "method": "esmc_of3gated_shuf_a5",
+    "n_required": 8,
+    "n_finite": 8,
+    "cohort_sha256": "d8839ac2a7898514fe7a3181164fc91d4e99f7003c883609125776fa2317986e",
+    "mean": -0.19087500000000002,
+    "ci95_lo": -0.9611499999999997,
+    "ci95_hi": 0.806525,
+    "reference": "esmc",
+    "wilcoxon_p": 0.4609375
+   }
+  },
+  {
+   "label": "curated_parents",
+   "sample_class": "viral_protein",
+   "n": 11,
+   "cohort_sha256": "cf12063946f2755fbc1c650ad18a5f0b22c3c63affa8841859e3e5e8fa2f1de3",
+   "methods": {
+    "esmc": {
+     "mean": 0.6177272727272727
+    },
+    "esmc_of3gated_a5": {
+     "mean": 0.5272727272727272
+    }
+   },
+   "paired": {
+    "label": "curated_parents",
+    "arm": "matched",
+    "method": "esmc_of3gated_a5",
+    "n_required": 11,
+    "n_finite": 11,
+    "cohort_sha256": "cf12063946f2755fbc1c650ad18a5f0b22c3c63affa8841859e3e5e8fa2f1de3",
+    "mean": -0.09045454545454548,
+    "ci95_lo": -0.835640909090909,
+    "ci95_hi": 0.6164636363636363,
+    "reference": "esmc",
+    "wilcoxon_p": 0.8984375
+   }
+  },
+  {
+   "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+   "sample_class": "viral_protein",
+   "n": 11,
+   "cohort_sha256": "cf12063946f2755fbc1c650ad18a5f0b22c3c63affa8841859e3e5e8fa2f1de3",
+   "methods": {
+    "esmc": {
+     "mean": 0.6177272727272727
+    },
+    "esmc_of3gated_shuf_a5": {
+     "mean": 0.7832727272727272
+    }
+   },
+   "paired": {
+    "label": "alpha_controls__esmc_of3gated_shuf_a5_vs_esmc",
+    "arm": "matched",
+    "method": "esmc_of3gated_shuf_a5",
+    "n_required": 11,
+    "n_finite": 11,
+    "cohort_sha256": "cf12063946f2755fbc1c650ad18a5f0b22c3c63affa8841859e3e5e8fa2f1de3",
+    "mean": 0.16554545454545458,
+    "ci95_lo": -0.006818181818181785,
+    "ci95_hi": 0.37855227272727276,
+    "reference": "esmc",
+    "wilcoxon_p": 0.0537109375
+   }
+  }
+ ],
+ "case_study_score_summary": [
+  {
+   "slug": "ood_ar",
+   "gate_z": 19.732,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9"
+  },
+  {
+   "slug": "ood_ca2",
+   "gate_z": 3.95,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9"
+  },
+  {
+   "slug": "ood_cdk2",
+   "gate_z": 7.785,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9"
+  },
+  {
+   "slug": "ood_romk",
+   "gate_z": -1.183,
+   "cohort_sha256": "4a0e7f15c36d216849309d8b206ff3995de484fdd3292c954c8d7ac11362bde9"
+  }
+ ]
+}

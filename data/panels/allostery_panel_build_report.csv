@@ -1,0 +1,11 @@
+acc,slug,name,fold_len,uniprot_len,allosteric,active,id_match,id_mismatch,dropped_outside_domain
+P31016,allo_psd95_pdz3,PSD-95 PDZ3 (rat DLG4),101,724,14,8,21,0,0
+P0ABQ4,allo_dhfr,E. coli DHFR,159,159,12,11,17,1,0
+P03023,allo_laci,E. coli LacI,360,360,14,12,26,0,0
+P69905,allo_hba,Human hemoglobin alpha,142,142,11,2,13,0,0
+P68871,allo_hbb,Human hemoglobin beta,147,147,11,2,13,0,0
+P0A786,allo_atcase_cat,E. coli ATCase catalytic,311,311,0,14,0,0,0
+P0A7F3,allo_atcase_reg,E. coli ATCase regulatory,153,153,18,0,18,0,0
+P35557,allo_gck,Human glucokinase,465,465,9,18,3,0,0
+P0A6Y8,allo_dnak,E. coli DnaK,638,638,15,13,13,0,0
+O15530,allo_pdk1,Human PDK1,556,556,12,4,10,0,0
